@@ -1,0 +1,37 @@
+identity:
+  name: dxe_mcp_tool_product_query_get
+  author: Dify
+  label:
+    zh_Hans: 获取产品详情
+    en_US: Get Product Details
+
+description:
+  human:
+    zh_Hans: 获取指定产品的详细信息
+    en_US: Get detailed information of specified product
+  llm: Tool for getting product details
+  
+parameters:
+  - name: id
+    label:
+      zh_Hans: 产品ID
+      en_US: Product ID
+    type: number
+    required: true
+    human_description:
+      zh_Hans: 要查询的产品ID
+      en_US: ID of the product to query
+    form: llm
+  - name: open_object_id
+    label:
+      zh_Hans: 开放平台对象ID
+      en_US: Open Platform Object ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 开放平台对象ID（可选）
+      en_US: Open platform object ID (optional)
+    form: llm
+extra:
+  python:
+    source: tools/product/query/get_product.py

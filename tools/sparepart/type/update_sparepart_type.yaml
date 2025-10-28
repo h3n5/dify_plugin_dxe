@@ -1,0 +1,45 @@
+identity:
+  name: "create_sparepart_type"
+  author: "chen"
+  label:
+    en_US: "create sparepart type"
+    zh_Hans: "修改备件类别"
+description:
+  human:
+    en_US: "use mcp to  create sparepart type "
+    zh_Hans: "修改备件类别"
+  llm: "use mcp to create sparepart type "
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: sparepart type id
+      zh_Hans: 备件类别ID
+    human_description:
+      en_US: "sparepart type id"
+      zh_Hans: "备件类别ID"
+    form: llm
+  - name: name
+    type: string
+    required: false
+    label:
+      en_US: name
+      zh_Hans: 备件类别名称
+    human_description:
+      en_US: "name"
+      zh_Hans: "备件类别名称"
+    form: llm
+  - name: open_object_id
+    type: string
+    required: true
+    label:
+      en_US: open object id
+      zh_Hans: 开放平台对象ID
+    human_description:
+      en_US: "open object id"
+      zh_Hans: "开放平台对象ID"
+    form: llm
+extra:
+  python:
+    source: tools/sparepart/type/update_sparepart_type.py

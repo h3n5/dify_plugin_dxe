@@ -1,0 +1,29 @@
+id: delete_event_detailctrl
+name:
+  zh_Hans: 删除事件明细控件内容
+  en_US: Delete Event Detail Control Content
+identity:
+  name: delete_event_detailctrl
+  author: dify
+  label:
+    zh_Hans: 删除事件明细控件内容
+    en_US: Delete Event Detail Control Content
+description:
+  human:
+    zh_Hans: 删除指定ID的事件明细控件内容
+    en_US: Delete event detail control content by ID
+  llm: Delete event detail control content by ID by calling API
+parameters:
+  - name: id
+    label:
+      zh_Hans: 明细控件内容ID
+      en_US: Detail Control Content ID
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 要删除的明细控件内容的唯一标识符
+      en_US: The unique identifier of the detail control content to delete
+    form: llm
+extra:
+  python:
+    source: tools/event/detailctrl/delete_detailctrl.py

@@ -1,0 +1,35 @@
+identity:
+  name: "listbypage_knowledge_faq"
+  author: "chen"
+  label:
+    en_US: "listbypage knowledge faq"
+    zh_Hans: "分页查询知识库faq"
+description:
+  human:
+    en_US: "use mcp to listbypage knowledge faq"
+    zh_Hans: "use mcp to listbypage knowledge faq"
+  llm: "use mcp to listbypage knowledge faq"
+parameters:
+  - name: name
+    type: string
+    required: false
+    label:
+      en_US: name
+      zh_Hans: 问题
+    human_description:
+      en_US: "name"
+      zh_Hans: "问题"
+    form: llm
+  - name: categaryId
+    type: string
+    required: false
+    label:
+      en_US: categaryId
+      zh_Hans: 分类id
+    human_description:
+      en_US: "categaryId"
+      zh_Hans: "分类id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/faq/total_knowledge_faq.py

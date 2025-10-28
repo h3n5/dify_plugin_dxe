@@ -1,0 +1,45 @@
+identity:
+  name: "listbypage_group"
+  author: "zhz"
+  label:
+    en_US: "listbypage group"
+    zh_Hans: "分页查询团队"
+description:
+  human:
+    en_US: "use mcp to listbypage group"
+    zh_Hans: "使用MCP分页查询团队"
+  llm: "use mcp to listbypage group"
+parameters:
+  - name: name
+    type: string
+    required: false
+    label:
+      en_US: name
+      zh_Hans: 团队名称
+    human_description:
+      en_US: "name"
+      zh_Hans: "团队名称"
+    form: llm
+  - name: pageIndex
+    type: string
+    required: true
+    label:
+      en_US: pageIndex
+      zh_Hans: 页码
+    human_description:
+      en_US: "pageIndex"
+      zh_Hans: "页码"
+    form: llm
+  - name: pageSize
+    type: string
+    required: true
+    label:
+      en_US: pageSize
+      zh_Hans: 每页数量
+    human_description:
+      en_US: "pageSize"
+      zh_Hans: "每页数量"
+    form: llm
+extra:
+  python:
+    source: tools/org/group/listbypage_group.py

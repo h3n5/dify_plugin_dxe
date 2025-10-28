@@ -1,0 +1,55 @@
+identity:
+  name: "receipt_multiapprove_order"
+  author: "chen"
+  label:
+    en_US: "receipt multiapprove order"
+    zh_Hans: "回执审批"
+description:
+  human:
+    en_US: "order receipt multiapprove"
+    zh_Hans: "回执审批"
+  llm: "use mcp to receipt multiapprove order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: approvalNodeId
+    type: string
+    required: true
+    label:
+      en_US: approvalNodeId
+      zh_Hans: 审批节点ID
+    human_description:
+      en_US: 'approvalNodeId'
+      zh_Hans: '审批节点ID'
+    form: llm
+  - name: approveResult
+    type: string
+    required: true
+    label:
+      en_US: approveResult
+      zh_Hans: 审批结果
+    human_description:
+      en_US: 'approve result 1-agress  2-refuse'
+      zh_Hans: '审批结果 1-同意 2-拒绝'
+    form: llm
+  - name: reason
+    type: string
+    required: false
+    label:
+      en_US: reason
+      zh_Hans: 审批备注
+    human_description:
+      en_US: 'reason'
+      zh_Hans: '审批备注'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/receipt_multiapprove_order.py

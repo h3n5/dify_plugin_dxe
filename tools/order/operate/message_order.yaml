@@ -1,0 +1,65 @@
+identity:
+  name: "message_order"
+  author: "chen"
+  label:
+    en_US: "message order"
+    zh_Hans: "工单留言"
+description:
+  human:
+    en_US: "use mcp to message order"
+    zh_Hans: "使用MCP留言工单"
+  llm: "use mcp to message order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: content
+    type: string
+    required: true
+    label:
+      en_US: content
+      zh_Hans: 留言内容
+    human_description:
+      en_US: 'content'
+      zh_Hans: '留言内容'
+    form: llm
+  - name: images
+    type: string
+    required: false
+    label:
+      en_US: images
+      zh_Hans: 图片
+    human_description:
+      en_US: 'images must be json array , like ["图片1","图片2"]'
+      zh_Hans: '图片定义的JSON数组，例如：["图片1","图片2"]'
+    form: llm
+  - name: fileUrls
+    type: string
+    required: false
+    label:
+      en_US: fileUrls
+      zh_Hans: 文件链接
+    human_description:
+      en_US: 'fileUrls must be json array , like ["文件1","文件2"]'
+      zh_Hans: '文件链接定义的JSON数组，例如：["文件1","文件2"]'
+    form: llm
+  - name: isCustomerView
+    type: string
+    required: false
+    label:
+      en_US: isCustomerView
+      zh_Hans: 客户是否可见
+    human_description:
+      en_US: 'isCustomerView'
+      zh_Hans: '客户是否可见'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/message_order.py

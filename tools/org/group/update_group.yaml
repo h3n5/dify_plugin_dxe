@@ -1,0 +1,85 @@
+identity:
+  name: "update_group"
+  author: "zhz"
+  label:
+    en_US: "update group"
+    zh_Hans: "修改团队"
+description:
+  human:
+    en_US: "use mcp to update group"
+    zh_Hans: "使用MCP修改团队"
+  llm: "use mcp to update group"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 服务团队id
+    human_description:
+      en_US: "id"
+      zh_Hans: "服务团队id"
+    form: llm
+  - name: name
+    type: string
+    required: true
+    label:
+      en_US: name
+      zh_Hans: 团队名称
+    human_description:
+      en_US: "name"
+      zh_Hans: "团队名称"
+    form: llm
+  - name: descri
+    type: string
+    required: false
+    label:
+      en_US: descri
+      zh_Hans: 描述
+    human_description:
+      en_US: "descri"
+      zh_Hans: "描述"
+    form: llm
+  - name: type
+    type: string
+    required: true
+    label:
+      en_US: type
+      zh_Hans: 团队类型（总部 分部 服务商）
+    human_description:
+      en_US: "type"
+      zh_Hans: "团队类型（总部 分部 服务商）"
+    form: llm
+  - name: workerList
+    type: string
+    required: false
+    label:
+      en_US: workerList
+      zh_Hans: 团队服务人员
+    human_description:
+      en_US: "workerList"
+      zh_Hans: "团队服务人员"
+    form: llm
+  - name: areas
+    type: string
+    required: false
+    label:
+      en_US: areas
+      zh_Hans: 服务区域
+    human_description:
+      en_US: "areas"
+      zh_Hans: "服务区域"
+    form: llm
+  - name: deliverList
+    type: string
+    required: false
+    label:
+      en_US: deliverList
+      zh_Hans: 团队派单员
+    human_description:
+      en_US: "deliverList"
+      zh_Hans: "团队派单员"
+    form: llm
+extra:
+  python:
+    source: tools/org/group/update_group.py

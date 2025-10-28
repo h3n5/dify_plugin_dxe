@@ -1,0 +1,36 @@
+identity:
+  name: "schedule_save_fields_value_order"
+  author: "chen"
+  label:
+    en_US: "order save schedule fields value"
+    zh_Hans: "保存工单进度"
+description:
+  human:
+    en_US: "use mcp to save schedule fields value order"
+    zh_Hans: "保存工单进度"
+  llm: "use mcp to save schedule fields value order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: schedules
+    type: string
+    required: false
+    label:
+      en_US: schedules
+      zh_Hans: 进度信息
+    human_description:
+      en_US: 'schedules must be json array , like [{"id": "进度id", "values": [{"字段id": "字段值"}]}]'
+      zh_Hans: '进度信息定义的JSON数组，例如：[{"id": "进度id", "values": [{"字段id": "字段值"}]}]'
+    form: llm
+
+extra:
+  python:
+    source: tools/order/operate/schedule_save_fields_value_order.py

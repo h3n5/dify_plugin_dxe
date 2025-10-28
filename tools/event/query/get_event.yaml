@@ -1,0 +1,56 @@
+id: get_event
+name: get_event
+title:
+  zh_Hans: 获取事件信息
+  en_US: Get Event Information
+
+description:
+  human:
+    zh_Hans: 获取事件详细信息，可通过filters参数指定需要返回的额外信息
+    en_US: Get detailed event information, can specify additional information to return via filters parameter
+  llm: Tool for getting detailed event information, supports querying by ID or open platform object ID
+  
+parameters:
+  - name: id
+    label:
+      zh_Hans: 事件ID
+      en_US: Event ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 事件唯一标识符 (与open_object_id至少需要提供一个)
+      en_US: Unique event identifier (at least one of id or open_object_id is required)
+    form: llm
+  
+  - name: open_object_id
+    label:
+      zh_Hans: 开放平台对象ID
+      en_US: Open Platform Object ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 开放平台对象标识符 (与id至少需要提供一个)
+      en_US: Open platform object identifier (at least one of id or open_object_id is required)
+    form: llm
+  
+  - name: filters
+    label:
+      zh_Hans: 额外信息过滤器
+      en_US: Additional Information Filters
+    type: object
+    required: false
+    human_description:
+      zh_Hans: 需要返回的额外信息，可选值包括：eventTmplInfo, eventProduct, serviceItems, eventTags, detailCtrls, coordintionUsers, eventMessages, locationInfo
+      en_US: Additional information to return, optional values include eventTmplInfo, eventProduct, serviceItems, eventTags, detailCtrls, coordintionUsers, eventMessages, locationInfo
+    form: llm
+  
+identity:
+  name: get_event
+  author: Dify
+  label:
+    zh_Hans: 获取事件信息
+    en_US: Get Event Information
+  
+extra:
+  python:
+    source: tools/event/query/get_event.py

@@ -1,0 +1,25 @@
+identity:
+  name: "delete_order"
+  author: "chen"
+  label:
+    en_US: "delete order"
+    zh_Hans: "删除工单"
+description:
+  human:
+    en_US: "use mcp to delete order"
+    zh_Hans: "使用MCP删除工单"
+  llm: "use mcp to delete order"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use order id to delete order"
+      zh_Hans: "使用工单ID删除工单"
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/delete_order.py

@@ -1,0 +1,29 @@
+id: create_event_detailctrl
+name:
+  zh_Hans: 添加事件明细控件内容
+  en_US: Create Event Detail Control Content
+identity:
+  name: create_event_detailctrl
+  author: dify
+  label:
+    zh_Hans: 添加事件明细控件内容
+    en_US: Create Event Detail Control Content
+description:
+  human:
+    zh_Hans: 为事件添加新的明细控件内容
+    en_US: Create new detail control content for an event
+  llm: Add detail control content to a specified event by calling API
+parameters:
+  - name: fields
+    type: string
+    required: true
+    label:
+      en_US: fields
+      zh_Hans: 字段
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+extra:
+  python:
+    source: tools/event/detailctrl/create_detailctrl.py

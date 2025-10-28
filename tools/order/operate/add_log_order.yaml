@@ -1,0 +1,45 @@
+identity:
+  name: "add_log_order"
+  author: "chen"
+  label:
+    en_US: "add order log"
+    zh_Hans: "填写工单日志"
+description:
+  human:
+    en_US: "use mcp to add log order"
+    zh_Hans: "使用MCP填写工单日志"
+  llm: "use mcp to add log order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: logRemark
+    type: string
+    required: false
+    label:
+      en_US: logRemark
+      zh_Hans: 操作内容备注
+    human_description:
+      en_US: "logRemark"
+      zh_Hans: "操作内容备注"
+    form: llm
+  - name: logAction
+    type: string
+    required: false
+    label:
+      en_US: logAction
+      zh_Hans: 操作内容
+    human_description:
+      en_US: "logAction"
+      zh_Hans: "操作内容"
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/add_log_order.py

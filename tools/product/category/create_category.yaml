@@ -1,0 +1,46 @@
+  identity:
+    name: create_category
+    author: dify
+    label:
+      zh_Hans: 新增产品类别
+      en_US: Create Product Category
+  description:
+    human:
+      zh_Hans: 新增产品类别信息
+      en_US: Create product category information
+    llm: Tool for creating a single product category
+  parameters:
+    - name: name
+      label:
+        zh_Hans: 产品类别名称
+        en_US: Product Category Name
+      type: string
+      required: true
+      human_description:
+        zh_Hans: 产品类别的名称
+        en_US: The name of the product category
+      form: llm
+    - name: openObjectId
+      label:
+        zh_Hans: 开放平台对象ID
+        en_US: Open Platform Object ID
+      type: string
+      required: true
+      human_description:
+        zh_Hans: 产品类别在开放平台中的唯一标识
+        en_US: The unique identifier of the product category in the open platform
+      form: llm
+    - name: parentOpenObjectId
+      label:
+        zh_Hans: 父级开放平台对象ID
+        en_US: Parent Open Platform Object ID
+      type: string
+      required: false
+      human_description:
+        zh_Hans: 父级产品类别的开放平台ID，如无父级则不填
+        en_US: Open platform ID of the parent product category, leave blank if there is no parent
+      form: llm
+
+  extra:
+    python:
+      source: tools/product/category/create_category.py

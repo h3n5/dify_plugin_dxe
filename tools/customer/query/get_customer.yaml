@@ -1,0 +1,45 @@
+identity:
+  name: "get_customer"
+  author: "chen"
+  label:
+    en_US: "get customer"
+    zh_Hans: "获取客户详情"
+description:
+  human:
+    en_US: "use mcp to get customer details"
+    zh_Hans: "使用mcp获取客户详情"
+  llm: "use mcp to get customer details"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: customer id
+      zh_Hans: 客户id
+    human_description:
+      en_US: "customer id (choose one from id/openObjectId)"
+      zh_Hans: "id(id/openObjectId二选一)"
+    form: llm
+  - name: openObjectId
+    type: string
+    required: false
+    label:
+      en_US: openObjectId
+      zh_Hans: 开放对象id
+    human_description:
+      en_US: "open object id (choose one from id/openObjectId)"
+      zh_Hans: "开放对象id(id/openObjectId二选一)"
+    form: llm
+  - name: filters
+    type: string
+    required: false
+    label:
+      en_US: filters
+      zh_Hans: 查找内容
+    human_description:
+      en_US: "search content, multiple separated by commas (customerLinkPerson: customer contact person; customerAddress: customer address; customerProduct: customer product; customerOrder: customer order; customerTag: customer tag; detailCtrls: detail controls; belongBusinessUsers: belonging business users; belongServiceGroups: belonging service groups)"
+      zh_Hans: "查找内容,多个以逗号隔开\n(customerLinkPerson：客户联系人；\ncustomerAddress：客户地址；\ncustomerProduct ：客户产品；\ncustomerOrder：客户工单；\ncustomerTag：客户标签；\ndetailCtrls：明细控件；\nbelongBusinessUsers：归属业务员；\nbelongServiceGroups：归属服务团队；\n)"
+    form: llm
+extra:
+  python:
+    source: tools/customer/query/get_customer.py

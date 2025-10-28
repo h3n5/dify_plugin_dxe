@@ -1,0 +1,25 @@
+identity:
+  name: "old_sparepart_warehouse_total"
+  author: "chen"
+  label:
+    en_US: "old sparepart warehouse total"
+    zh_Hans: "查询旧件总仓仓库总数"
+description:
+  human:
+    en_US: "use mcp to old sparepart warehouse total"
+    zh_Hans: "use mcp to old sparepart warehouse total"
+  llm: "use mcp to old sparepart warehouse total"
+parameters:
+  - name: keyword
+    type: string
+    required: false
+    label:
+      en_US: keyword
+      zh_Hans: 旧件名称及旧件编号模糊搜索
+    human_description:
+      en_US: "keyword"
+      zh_Hans: "旧件名称及旧件编号模糊搜索"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/oldsparepart/stock/old_sparepart_warehouse_total.py

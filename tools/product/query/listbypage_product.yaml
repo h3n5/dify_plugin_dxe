@@ -1,0 +1,77 @@
+identity:
+  name: dxe_mcp_tool_product_query_listbypage
+  author: Dify
+  label:
+    zh_Hans: 分页获取产品列表
+    en_US: Get Product List by Page
+description:
+  human:
+    zh_Hans: 分页获取产品列表，支持按名称、编号、类别等条件筛选
+    en_US: Get product list by page, support filtering by name, code, category, etc.
+  llm: Tool for getting product list by page
+  
+parameters:
+  - name: page
+    label:
+      zh_Hans: 页码
+      en_US: Page number
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 页码（可选）
+      en_US: Page number (optional)
+    form: llm
+  - name: page_size
+    label:
+      zh_Hans: 每页数量
+      en_US: Page size
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 每页显示的记录数（可选）
+      en_US: Number of records per page (optional)
+    form: llm
+  - name: name
+    label:
+      zh_Hans: 产品名称
+      en_US: Product name
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 产品名称（可选，用于搜索）
+      en_US: Product name (optional, for search)
+    form: llm
+  - name: code
+    label:
+      zh_Hans: 产品编号
+      en_US: Product code
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 产品编号（可选，用于搜索）
+      en_US: Product code (optional, for search)
+    form: llm
+  - name: productionCategory_id
+    label:
+      zh_Hans: 产品类别ID
+      en_US: Product category ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 产品类别ID（可选，用于筛选）
+      en_US: Product category ID (optional, for filtering)
+    form: llm
+  - name: open_object_id
+    label:
+      zh_Hans: 开放平台对象ID
+      en_US: Open Platform Object ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 开放平台对象ID（可选）
+      en_US: Open platform object ID (optional)
+    form: llm
+
+extra:
+  python:
+    source: tools/product/query/listbypage_product.py

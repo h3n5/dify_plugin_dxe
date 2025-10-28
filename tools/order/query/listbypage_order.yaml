@@ -1,0 +1,65 @@
+identity:
+  name: "listbypage_order"
+  author: "chen"
+  label:
+    en_US: "listbypage order"
+    zh_Hans: "分页查询工单"
+description:
+  human:
+    en_US: "use mcp to listbypage order"
+    zh_Hans: "use mcp to listbypage order"
+  llm: "use mcp to listbypage order"
+parameters:
+  - name: tmplId
+    type: string
+    required: false
+    label:
+      en_US: tmplId
+      zh_Hans: 工单模板ID
+    human_description:
+      en_US: "use tmplId to query order"
+      zh_Hans: "使用工单模板ID查询工单"
+    form: llm
+  - name: pageIndex
+    type: string
+    required: true
+    label:
+      en_US: pageIndex
+      zh_Hans: 页码
+    human_description:
+      en_US: "use pageIndex to query order"
+      zh_Hans: "使用页码查询工单"
+    form: llm
+  - name: pageSize
+    type: string
+    required: true
+    label:
+      en_US: pageSize
+      zh_Hans: 每页数量
+    human_description:
+      en_US: "use pageSize to query order"
+      zh_Hans: "使用每页数量查询工单"
+    form: llm
+  - name: startTakeOrderTime
+    type: string
+    required: false
+    label:
+      en_US: startTakeOrderTime
+      zh_Hans: 下单开始时间
+    human_description:
+      en_US: "use startTakeOrderTime to query order"
+      zh_Hans: "使用下单开始时间查询工单"
+    form: llm
+  - name: endTakeOrderTime
+    type: string
+    required: false
+    label:
+      en_US: endTakeOrderTime
+      zh_Hans: 下单结束时间
+    human_description:
+      en_US: "use endTakeOrderTime to query order"
+      zh_Hans: "使用下单结束时间查询工单"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/listbypage_order.py

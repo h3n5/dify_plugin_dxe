@@ -1,0 +1,25 @@
+identity:
+  name: "operation_list"
+  author: "chen"
+  label:
+    en_US: "operation list"
+    zh_Hans: "备件出入库类型查询"
+description:
+  human:
+    en_US: "use mcp to operation list"
+    zh_Hans: "use mcp to operation list"
+  llm: "use mcp to operation list"
+parameters:
+  - name: type
+    type: string
+    required: false
+    label:
+      en_US: type
+      zh_Hans: 1入库2出库
+    human_description:
+      en_US: "type"
+      zh_Hans: "1入库2出库"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/operation_list.py

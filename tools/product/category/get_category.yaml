@@ -1,0 +1,26 @@
+  identity:
+    name: get_category
+    author: dify
+    label:
+      zh_Hans: 获取产品类别详情
+      en_US: Get Product Category Detail
+  description:
+    human:
+      zh_Hans: 获取指定产品类别的详细信息
+      en_US: Get detailed information of specified product category
+    llm: Tool for getting product category details, can query specific product category information by ID
+  parameters:
+    - name: id
+      label:
+        zh_Hans: 产品类别ID
+        en_US: Product Category ID
+      type: string
+      required: false
+      human_description:
+        zh_Hans: 要查询的产品类别ID，不填则获取所有产品类别
+        en_US: Product category ID to query, leave blank to get all product categories
+      form: llm
+
+  extra:
+    python:
+      source: tools/product/category/get_category.py

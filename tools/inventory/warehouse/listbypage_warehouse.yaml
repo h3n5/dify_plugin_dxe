@@ -1,0 +1,35 @@
+identity:
+  name: "listbypage_warehouse"
+  author: "chen"
+  label:
+    en_US: "listbypage warehouse"
+    zh_Hans: "分页查询备件仓库列表"
+description:
+  human:
+    en_US: "use mcp to listbypage warehouse"
+    zh_Hans: "use mcp to listbypage warehouse"
+  llm: "use mcp to listbypage warehouse"
+parameters:
+  - name: pageIndex
+    type: string
+    required: true
+    label:
+      en_US: pageIndex
+      zh_Hans: 页码
+    human_description:
+      en_US: "use pageIndex to query warehouse "
+      zh_Hans: "使用页码查询备件仓库列表"
+    form: llm
+  - name: pageSize
+    type: string
+    required: true
+    label:
+      en_US: pageSize
+      zh_Hans: 每页数量
+    human_description:
+      en_US: "use pageSize to query warehouse"
+      zh_Hans: "使用每页数量查询备件仓库列表"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/warehouse/listbypage_warehouse.py

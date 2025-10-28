@@ -1,0 +1,25 @@
+identity:
+  name: "delete_detailctrl"
+  author: "chen"
+  label:
+    en_US: "delete_detailctrl"
+    zh_Hans: "删除客户明细控件内容"
+description:
+  human:
+    en_US: "Delete Customer Detail Control Content"
+    zh_Hans: "删除客户明细控件内容"
+  llm: "Delete Customer Detail Control Content"
+parameters:
+  - name: id
+    label:
+      en_US: Detail Control Content ID
+      zh_Hans: 明细控件内容ID
+    type: string
+    required: true
+    human_description:
+      en_US: The unique identifier of the detail control content to delete
+      zh_Hans: 要删除的明细控件内容的唯一标识符
+    form: llm
+extra:
+  python:
+    source: tools/customer/detailctrl/delete_detailctrl.py

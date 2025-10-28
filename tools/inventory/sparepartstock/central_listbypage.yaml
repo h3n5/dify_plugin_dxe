@@ -1,0 +1,55 @@
+identity:
+  name: "central_listbypage"
+  author: "chen"
+  label:
+    en_US: "central listbypage"
+    zh_Hans: "分页获取总仓库列表"
+description:
+  human:
+    en_US: "use mcp to central listbypage"
+    zh_Hans: "use mcp to central listbypage"
+  llm: "use mcp to central listbypage"
+parameters:
+  - name: warehouseId
+    type: string
+    required: false
+    label:
+      en_US: warehouseId
+      zh_Hans: 仓库id
+    human_description:
+      en_US: "warehouseId"
+      zh_Hans: "仓库id"
+    form: llm
+  - name: sparePartName
+    type: string
+    required: false
+    label:
+      en_US: sparePartName
+      zh_Hans: 备件名称
+    human_description:
+      en_US: "sparePartName"
+      zh_Hans: "备件名称"
+    form: llm
+  - name: pageIndex
+    type: string
+    required: false
+    label:
+      en_US: pageIndex
+      zh_Hans: 分页查询页
+    human_description:
+      en_US: "pageIndex"
+      zh_Hans: "分页查询页"
+    form: llm
+  - name: pageSize
+    type: string
+    required: false
+    label:
+      en_US: pageSize
+      zh_Hans: 分页查询大小
+    human_description:
+      en_US: "pageSize"
+      zh_Hans: "分页查询大小"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/central_listbypage.py

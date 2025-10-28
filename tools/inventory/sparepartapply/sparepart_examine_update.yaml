@@ -1,0 +1,35 @@
+identity:
+  name: "sparepart_examine_update"
+  author: "chen"
+  label:
+    en_US: "sparepart examine update"
+    zh_Hans: "备件审批单同步开放平台id接口"
+description:
+  human:
+    en_US: "use mcp tosparepart examine update"
+    zh_Hans: "使用MCP备件审批单同步开放平台id接口"
+  llm: "use mcp to  to sparepart examine update"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans:  id
+    human_description:
+      en_US: "id"
+      zh_Hans: "id"
+    form: llm
+  - name: open_object_id
+    type: string
+    required: true
+    label:
+      en_US: open object id
+      zh_Hans: open object id
+    human_description:
+      en_US: "open object id"
+      zh_Hans: "open object id"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartapply/sparepart_examine_update.py

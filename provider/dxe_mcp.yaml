@@ -1,0 +1,224 @@
+identity:
+  author: chen
+  name: dxe
+  label:
+    en_US: dxe_plugin
+    zh_Hans: 单小二
+  description:
+    en_US: danxiaoer Operating components.
+    zh_Hans: 单小二操作组件。
+  icon: icon.svg
+extra:
+  python:
+    source: provider/dxe_mcp.py
+tools:
+  # Order related tools
+  - tools/order/query/listbypage_order.yaml
+  - tools/order/query/get_order.yaml
+  - tools/order/query/schedule_fields_order.yaml
+  - tools/order/query/schedule_fields_value_order.yaml
+  - tools/order/query/loglist_order.yaml
+  - tools/order/query/logdetails_order.yaml
+  - tools/order/query/getsign_order.yaml
+
+  - tools/order/operate/create_order.yaml
+  - tools/order/operate/create_withaccept_order.yaml
+  - tools/order/operate/delete_order.yaml
+  - tools/order/operate/update_order.yaml
+  - tools/order/operate/update_matchfield_order.yaml
+  - tools/order/operate/update_bespokedate_order.yaml
+  - tools/order/operate/accept_agree_order.yaml
+  - tools/order/operate/accept_refuse_order.yaml
+  - tools/order/operate/designate_group_order.yaml
+  - tools/order/operate/designate_order.yaml
+  - tools/order/operate/accept_order.yaml
+  - tools/order/operate/refuse_order.yaml
+  - tools/order/operate/cancel_order.yaml
+  - tools/order/operate/start_order.yaml
+  - tools/order/operate/complete_order.yaml
+  - tools/order/operate/cc_order.yaml
+  - tools/order/operate/message_order.yaml
+  - tools/order/operate/create_multiapprove_order.yaml
+  - tools/order/operate/complete_multiapprove_order.yaml
+  - tools/order/operate/receipt_multiapprove_order.yaml
+  - tools/order/operate/settlement_multiapprove_order.yaml
+  - tools/order/operate/schedule_save_fields_value_order.yaml
+  - tools/order/operate/getprivacynumber_order.yaml
+  - tools/order/operate/progress_distribution_order.yaml
+  - tools/order/operate/pause_order.yaml
+  - tools/order/operate/restore_order.yaml
+  - tools/order/operate/orderreturn_order.yaml
+  - tools/order/operate/examine_edituser_order.yaml
+  - tools/order/operate/add_log_order.yaml
+  - tools/order/operate/addobjectproductions_order.yaml
+  - tools/order/operate/updateobjectproductions_order.yaml
+
+  # order detailctrl related tools
+  - tools/order/detailctrl/create.yaml
+  - tools/order/detailctrl/delete.yaml
+  - tools/order/detailctrl/get.yaml
+  - tools/order/detailctrl/list.yaml
+  - tools/order/detailctrl/update.yaml
+
+  # Customer related tools
+  - tools/customer/query/create_customer.yaml
+  - tools/customer/query/delete_customer.yaml
+  - tools/customer/query/get_customer.yaml
+  - tools/customer/query/listbypage_customer.yaml
+  - tools/customer/query/update_customer.yaml
+
+  # Customer detailctrl related tools
+  - tools/customer/detailctrl/create_detailctrl.yaml
+  - tools/customer/detailctrl/delete_detailctrl.yaml
+  - tools/customer/detailctrl/get_detailctrl.yaml
+  - tools/customer/detailctrl/list_detailctrl.yaml
+  - tools/customer/detailctrl/update_detailctrl.yaml
+
+  # Event detailctrl related tools
+  - tools/event/detailctrl/create_detailctrl.yaml
+  - tools/event/detailctrl/delete_detailctrl.yaml
+  - tools/event/detailctrl/get_detailctrl.yaml
+  - tools/event/detailctrl/list_detailctrl.yaml
+  - tools/event/detailctrl/update_detailctrl.yaml
+  
+  # # Event query and operate tools
+  - tools/event/query/create_event.yaml
+  - tools/event/query/delete_event.yaml
+  - tools/event/query/get_event.yaml
+  - tools/event/query/listbypage_event.yaml
+  - tools/event/query/update_event.yaml
+
+  # # Product related tools
+  - tools/product/category/batch_sync_category.yaml
+  - tools/product/category/create_category.yaml
+  - tools/product/category/delete_category.yaml
+  - tools/product/category/get_category.yaml
+  - tools/product/category/list_category.yaml
+  - tools/product/category/update_category.yaml
+  - tools/product/query/batch_sync_product.yaml
+  - tools/product/query/create_product.yaml
+  - tools/product/query/delete_product.yaml
+  - tools/product/query/get_product.yaml
+  - tools/product/query/listbypage_product.yaml
+  - tools/product/query/update_product.yaml
+
+  # # Customer Production related tools
+  - tools/customerProduction/update_customer_production.yaml
+  - tools/customerProduction/create_customer_production.yaml
+  - tools/customerProduction/delete_customer_production.yaml
+  - tools/customerProduction/get_customer_production.yaml
+  - tools/customerProduction/listbypage_customer_production.yaml
+
+
+
+  - tools/sparepart/type/sparepart_type_list.yaml
+  - tools/sparepart/type/delete_sparepart_type.yaml
+  - tools/sparepart/type/create_sparepart_type.yaml
+  - tools/sparepart/type/update_sparepart_type.yaml
+  - tools/sparepart/type/sparepart_type_detail.yaml
+  - tools/sparepart/type/batch_sync_sparepart_type.yaml
+  - tools/sparepart/listbypage_sparepart.yaml
+  - tools/sparepart/sparepart_detail.yaml
+  - tools/sparepart/delete_sparepart.yaml
+  - tools/sparepart/create_sparepart.yaml
+  - tools/sparepart/update_sparepart.yaml
+
+
+
+  - tools/knowledge/doc/type/knowledge_doc_type_list.yaml
+  - tools/knowledge/faq/type/knowledge_faq_type_list.yaml
+  - tools/knowledge/faq/save_knowledge_faq.yaml
+  - tools/knowledge/faq/listbypage_knowledge_faq.yaml
+  - tools/knowledge/faq/total_knowledge_faq.yaml
+  - tools/knowledge/faq/knowledge_faq_detail.yaml
+  - tools/knowledge/faq/knowledge_faq_delete.yaml
+  - tools/knowledge/doc/save_knowledge_doc.yaml
+  - tools/knowledge/doc/listbypage_knowledge_doc.yaml
+  - tools/knowledge/doc/total_knowledge_doc.yaml
+  - tools/knowledge/doc/knowledge_doc_detail.yaml
+  - tools/knowledge/doc/knowledge_doc_delete.yaml
+
+  - tools/examine/approvalProcess_query.yaml
+  - tools/examine/approvalProcess_detail.yaml
+
+  # - tools/inventory/warehouse/delete_warehouse.yaml
+  # - tools/inventory/warehouse/create_warehouse.yaml
+  # - tools/inventory/warehouse/total_warehouse.yaml
+  # - tools/inventory/warehouse/listbypage_warehouse.yaml
+  # org
+  - tools/org/group/create_group.yaml
+  - tools/org/group/get_group.yaml
+  - tools/org/group/listbypage_group.yaml
+  - tools/org/group/update_group.yaml
+  - tools/org/user/get_user.yaml
+  - tools/org/user/listbypage_user.yaml
+  - tools/org/user/update_user.yaml
+
+  # common
+  - tools/common/generate_short_url.yaml
+  - tools/common/send_sms.yaml
+  - tools/common/upload_file.yaml
+
+  # inventory
+  - tools/inventory/sparepartapply/sparepart_examine_get.yaml
+  - tools/inventory/sparepartapply/sparepart_examine_update.yaml
+  - tools/inventory/sparepartapply/sparepart_examine_pass.yaml
+  - tools/inventory/oldsparepart/stock/old_sparepart_warehouse_total.yaml
+  - tools/inventory/oldsparepart/stock/old_sparepart_warehouse_listbypage.yaml
+  - tools/inventory/oldsparepart/stock/old_sparepart_personal_total.yaml
+  - tools/inventory/oldsparepart/stock/old_sparepart_personal_listbypage.yaml
+  - tools/inventory/oldsparepart/recycling/create_recycle.yaml
+  - tools/inventory/sparepartstock/central_listbypage.yaml
+  - tools/inventory/sparepartstock/personal_listbypage.yaml
+  - tools/inventory/sparepartstock/central_total.yaml
+  - tools/inventory/sparepartstock/personal_total.yaml
+  - tools/inventory/sparepartstock/personal_apply.yaml
+  - tools/inventory/sparepartstock/personal_return.yaml
+  - tools/inventory/sparepartstock/warehouse_dedustock.yaml
+  - tools/inventory/sparepartstock/warehouse_addstock.yaml
+  - tools/inventory/sparepartstock/stock_inventory.yaml
+  - tools/inventory/sparepartstock/operation_list.yaml
+  - tools/inventory/sparepartstock/stock_sparestatistics.yaml
+
+  #  tmpl
+  - tools/tmpl/get_detailcontroltmpl_list.yaml
+  - tools/tmpl/get_customerTmplDetail.yaml
+  - tools/tmpl/get_DetailCtlInfo.yaml
+  - tools/tmpl/get_EvalTmplInfo.yaml
+  - tools/tmpl/get_ReceiptTmplInfo.yaml
+  - tools/tmpl/get_ProgressTmplInfo.yaml
+  - tools/tmpl/query_order_tml.yaml
+  - tools/tmpl/query_order_tml_detail.yaml
+  - tools/tmpl/get_eventTmplList.yaml
+  - tools/tmpl/get_eventTmplDetail.yaml
+  - tools/tmpl/get_productionTmplList.yaml
+  - tools/tmpl/get_ProductTmplInfo.yaml
+  - tools/tmpl/get_SparePartTmplDetail.yaml
+credentials_for_provider:
+  base_url:
+    type: text-input
+    required: true
+    label:
+      en_US: base_url
+      zh_Hans: base_url
+    placeholder:
+      en_US: base url
+      zh_Hans: 请求地址
+  app_key:
+    type: text-input
+    required: true
+    label:
+      en_US: App key
+      zh_Hans: App key
+    placeholder:
+      en_US: Please enter your App key
+      zh_Hans: 请输入你的App key
+  app_secret:
+    type: secret-input
+    required: true
+    label:
+      en_US: App secret
+      zh_Hans: App secret
+    placeholder:
+      en_US: Please enter your App secret
+      zh_Hans: 请输入你的App secret

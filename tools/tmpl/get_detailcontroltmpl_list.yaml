@@ -1,0 +1,14 @@
+identity:
+  name: "get_detailcontroltmpl_list"
+  author: "chen"
+  label:
+    en_US: "get detailcontroltmpl list"
+    zh_Hans: "获取所有明细控件模板列表"
+description:
+  human:
+    en_US: "use mcp to get detailcontroltmpl list"
+    zh_Hans: "use mcp to get detailcontroltmpl list"
+  llm: "use mcp to get detailcontroltmpl list"
+extra:
+  python:
+    source: tools/tmpl/get_detailcontroltmpl_list.py

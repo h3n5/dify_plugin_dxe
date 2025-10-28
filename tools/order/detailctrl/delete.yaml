@@ -1,0 +1,25 @@
+identity:
+  name: "get_order_detailctrl_delete"
+  author: "chen"
+  label:
+    en_US: "delete order detailctrl"
+    zh_Hans: "删除明细控件内容"
+description:
+  human:
+    en_US: "use mcp to delete order detailctrl"
+    zh_Hans: "use mcp to delete order detailctrl"
+  llm: "use mcp to delete order detailctrl"
+parameters:
+  - name: "id"
+    type: "string"
+    required: true
+    label:
+      en_US: "id"
+      zh_Hans: "id"
+    human_description:
+      en_US: "id of the detail control"
+      zh_Hans: "明细控件id"
+    form: llm
+extra:
+  python:
+    source: tools/order/detailctrl/delete.py

@@ -1,0 +1,25 @@
+identity:
+  name: "delete_warehouse"
+  author: "chen"
+  label:
+    en_US: "delete warehouse"
+    zh_Hans: "删除备件仓库"
+description:
+  human:
+    en_US: "use mcp to  delete warehouse "
+    zh_Hans: "删除备件仓库"
+  llm: "use mcp to delete warehouse"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: warehouse id
+      zh_Hans: 备件仓库id
+    human_description:
+      en_US: "warehouse id"
+      zh_Hans: "备件仓库id"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/warehouse/delete_warehouse.py

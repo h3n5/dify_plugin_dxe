@@ -1,0 +1,41 @@
+id: listbypage_event
+name:
+  zh_Hans: 分页获取事件列表
+  en_US: List Events by Page
+identity:
+  name: listbypage_event
+  author: dify
+  label:
+    zh_Hans: 分页获取事件列表
+    en_US: List Events by Page
+description:
+  human:
+    zh_Hans: 分页获取事件列表，返回事件基本信息
+    en_US: Get event list by page, returns basic event information
+  llm: Get event list information by calling API with pagination
+parameters:
+  - name: pageIndex
+    label:
+      zh_Hans: 起始页
+      en_US: Starting Page
+    type: string
+    required: true
+    default: 0
+    human_description:
+      zh_Hans: 起始页，从0开始
+      en_US: Starting page index, beginning from 0
+    form: llm
+  - name: pageSize
+    label:
+      zh_Hans: 每页条数
+      en_US: Page Size
+    type: string
+    required: true
+    default: 100
+    human_description:
+      zh_Hans: 每页显示的事件数量，最大100
+      en_US: Number of events per page, maximum 100
+    form: llm
+extra:
+  python:
+    source: tools/event/query/listbypage_event.py

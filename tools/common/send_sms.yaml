@@ -1,0 +1,65 @@
+identity:
+  name: "send_sms"
+  author: "zhz"
+  label:
+    en_US: "send sms"
+    zh_Hans: "发送短信"
+description:
+  human:
+    en_US: "use mcp to send sms"
+    zh_Hans: "使用MCP发送短信"
+  llm: "use mcp to send sms"
+parameters:
+  - name: orderId
+    type: string
+    required: false
+    label:
+      en_US: order id
+      zh_Hans: 工单id
+    human_description:
+      en_US: "order id"
+      zh_Hans: "工单id"
+    form: llm
+  - name: code
+    type: string
+    required: false
+    label:
+      en_US: code
+      zh_Hans: 编码
+    human_description:
+      en_US: "code"
+      zh_Hans: "编码"
+    form: llm
+  - name: phone
+    type: string
+    required: true
+    label:
+      en_US: phone
+      zh_Hans: 手机号
+    human_description:
+      en_US: "phone"
+      zh_Hans: "手机号"
+    form: llm
+  - name: content
+    type: string
+    required: true
+    label:
+      en_US: content
+      zh_Hans: 发送内容
+    human_description:
+      en_US: "content"
+      zh_Hans: "发送内容"
+    form: llm
+  - name: signature
+    type: string
+    required: false
+    label:
+      en_US: signature
+      zh_Hans: 签名
+    human_description:
+      en_US: "signature"
+      zh_Hans: "签名"
+    form: llm
+extra:
+  python:
+    source: tools/common/send_sms.py

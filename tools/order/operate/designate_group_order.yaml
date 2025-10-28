@@ -1,0 +1,35 @@
+identity:
+  name: "designate_group_order"
+  author: "chen"
+  label:
+    en_US: "designate group"
+    zh_Hans: "工单指派团队"
+description:
+  human:
+    en_US: "use mcp to designate group order"
+    zh_Hans: "使用MCP工单指派团队"
+  llm: "use mcp to designate group order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: groupName
+    type: string
+    required: true
+    label:
+      en_US: groupName
+      zh_Hans: 团队名称
+    human_description:
+      en_US: 'groupName'
+      zh_Hans: '团队名称'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/designate_group_order.py

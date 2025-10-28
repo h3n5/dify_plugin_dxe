@@ -1,0 +1,65 @@
+identity:
+  name: "examine_edituser_order"
+  author: "chen"
+  label:
+    en_US: "examine edituser order"
+    zh_Hans: "修改工单的审批用户"
+description:
+  human:
+    en_US: "use mcp to examine edituser order"
+    zh_Hans: "使用MCP修改工单的审批用户"
+  llm: "use mcp to examine edituser order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: type
+    type: string
+    required: false
+    label:
+      en_US: type
+      zh_Hans: 审批用户操作类型
+    human_description:
+      en_US: "type"
+      zh_Hans: "审批用户操作类型 1新增2删除3替换"
+    form: llm
+  - name: fk_t_approval_instance_id
+    type: string
+    required: false
+    label:
+      en_US: fk_t_approval_instance_id
+      zh_Hans: 审批实例ID
+    human_description:
+      en_US: "fk_t_approval_instance_id"
+      zh_Hans: "审批实例ID"
+    form: llm
+  - name: fk_t_approval_process_node_id
+    type: string
+    required: false
+    label:
+      en_US: fk_t_approval_process_node_id
+      zh_Hans: 审批节点ID
+    human_description:
+      en_US: "fk_t_approval_process_node_id"
+      zh_Hans: "审批节点ID"
+    form: llm
+  - name: approvalUserList
+    type: string
+    required: true
+    label:
+      en_US: approvalUserList
+      zh_Hans: 变更审批人
+    human_description:
+      en_US: 'approvalUserList must be json object , like {"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+      zh_Hans: '变更审批人定义的JSON对象，例如：{"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/examine_edituser_order.py

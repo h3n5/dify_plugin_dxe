@@ -1,0 +1,75 @@
+identity:
+  name: "create_group"
+  author: "zhz"
+  label:
+    en_US: "create group"
+    zh_Hans: "新增团队"
+description:
+  human:
+    en_US: "use mcp to create group"
+    zh_Hans: "使用MCP新增团队"
+  llm: "use mcp to create group"
+parameters:
+  - name: name
+    type: string
+    required: true
+    label:
+      en_US: name
+      zh_Hans: 团队名称
+    human_description:
+      en_US: "name"
+      zh_Hans: "团队名称"
+    form: llm
+  - name: descri
+    type: string
+    required: false
+    label:
+      en_US: descri
+      zh_Hans: 描述
+    human_description:
+      en_US: "descri"
+      zh_Hans: "描述"
+    form: llm
+  - name: type
+    type: string
+    required: true
+    label:
+      en_US: type
+      zh_Hans: 团队类型（总部 分部 服务商）
+    human_description:
+      en_US: "type"
+      zh_Hans: "团队类型（总部 分部 服务商）"
+    form: llm
+  - name: workerList
+    type: string
+    required: false
+    label:
+      en_US: workerList
+      zh_Hans: 团队服务人员
+    human_description:
+      en_US: "workerList"
+      zh_Hans: "团队服务人员"
+    form: llm
+  - name: areas
+    type: string
+    required: false
+    label:
+      en_US: areas
+      zh_Hans: 服务区域
+    human_description:
+      en_US: "areas"
+      zh_Hans: "服务区域"
+    form: llm
+  - name: deliverList
+    type: string
+    required: false
+    label:
+      en_US: deliverList
+      zh_Hans: 团队派单员
+    human_description:
+      en_US: "deliverList"
+      zh_Hans: "团队派单员"
+    form: llm
+extra:
+  python:
+    source: tools/org/group/create_group.py

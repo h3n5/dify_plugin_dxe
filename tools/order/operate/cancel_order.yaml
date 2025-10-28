@@ -1,0 +1,35 @@
+identity:
+  name: "cancel_order"
+  author: "chen"
+  label:
+    en_US: "cancel order"
+    zh_Hans: "取消工单"
+description:
+  human:
+    en_US: "use mcp to cancel order"
+    zh_Hans: "使用MC取消工单"
+  llm: "use mcp to cancel order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: cancelCause
+    type: string
+    required: false
+    label:
+      en_US: cancelCause
+      zh_Hans: 取消原因
+    human_description:
+      en_US: "cancelCause"
+      zh_Hans: "取消原因"
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/cancel_order.py

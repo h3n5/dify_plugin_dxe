@@ -1,0 +1,45 @@
+identity:
+  name: "sparepart_examine_unpass"
+  author: "chen"
+  label:
+    en_US: "sparepart examine unpass"
+    zh_Hans: "备件申领审批拒绝"
+description:
+  human:
+    en_US: "use mcp tosparepart examine unpass"
+    zh_Hans: "使用MCP备件申领审批拒绝"
+  llm: "use mcp to  to sparepart examine unpass"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans:  id
+    human_description:
+      en_US: "id"
+      zh_Hans: "id"
+    form: llm
+  - name: approvalRemark
+    type: string
+    required: true
+    label:
+      en_US: approvalRemark
+      zh_Hans: 审批备注
+    human_description:
+      en_US: "approvalRemark"
+      zh_Hans: "approvalRemark"
+    form: llm
+  - name: userMap
+    type: string
+    required: true
+    label:
+      en_US: userMap
+      zh_Hans: 审批人员
+    human_description:
+      en_US: 'userMap must be json object , like {"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+      zh_Hans: '负责人定义的JSON对象，例如：{"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartapply/sparepart_examine_unpass.py

@@ -1,0 +1,58 @@
+identity:
+  name: dxe_mcp_tool_product_query_create
+  author: Dify
+  label:
+    zh_Hans: 新建产品
+    en_US: Create Product
+
+description:
+  human:
+    zh_Hans: 创建新产品信息
+    en_US: Create new product information
+  llm: Tool for creating product
+  
+parameters:
+  - name: name
+    label:
+      zh_Hans: 产品名称
+      en_US: Product Name
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 产品的名称
+      en_US: Name of the product
+    form: llm
+  - name: code
+    label:
+      zh_Hans: 产品编号
+      en_US: Product Code
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 产品的编号
+      en_US: Code of the product
+    form: llm
+  - name: productionCategoryId
+    label:
+      zh_Hans: 产品类别ID
+      en_US: Product Category ID
+    type: number
+    required: true
+    human_description:
+      zh_Hans: 产品所属类别的ID
+      en_US: ID of the product category
+    form: llm
+  - name: open_object_id
+    label:
+      zh_Hans: 开放平台对象ID
+      en_US: Open Platform Object ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 开放平台对象ID（可选）
+      en_US: Open platform object ID (optional)
+    form: llm
+  
+extra:
+  python:
+    source: tools/product/query/create_product.py

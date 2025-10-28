@@ -1,0 +1,14 @@
+identity:
+  name: "get_customerTmplDetail"
+  author: "chen"
+  label:
+    en_US: "get customerTmplDetail"
+    zh_Hans: "获取客户模板详情"
+description:
+  human:
+    en_US: "use mcp to get customerTmplDetail"
+    zh_Hans: "use mcp to get customerTmplDetail"
+  llm: "use mcp to get customerTmplDetail"
+extra:
+  python:
+    source: tools/tmpl/get_customerTmplDetail.py

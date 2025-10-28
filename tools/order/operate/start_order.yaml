@@ -1,0 +1,66 @@
+identity:
+  name: "start_order"
+  author: "chen"
+  label:
+    en_US: "start order"
+    zh_Hans: "工单开始服务"
+description:
+  human:
+    en_US: "use mcp to start order"
+    zh_Hans: "使用MC开始服务工单"
+  llm: "use mcp to tart order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: longitude
+    type: string
+    required: false
+    label:
+      en_US: longitude
+      zh_Hans: 服务时定位的经度
+    human_description:
+      en_US: "longitude"
+      zh_Hans: "服务时定位的经度"
+    form: llm
+  - name: latitude
+    type: string
+    required: false
+    label:
+      en_US: latitude
+      zh_Hans: 服务时定位的纬度
+    human_description:
+      en_US: "latitude"
+      zh_Hans: "服务时定位的纬度"
+    form: llm
+  - name: address
+    type: string
+    required: false
+    label:
+      en_US: address
+      zh_Hans: 服务时定位的地址
+    human_description:
+      en_US: "address"
+      zh_Hans: "服务时定位的地址"
+    form: llm
+  - name: distance
+    type: string
+    required: false
+    label:
+      en_US: distance
+      zh_Hans: 与目的地的距离
+    human_description:
+      en_US: "distance"
+      zh_Hans: "与目的地的距离(单位:米)"
+    form: llm
+
+extra:
+  python:
+    source: tools/order/operate/start_order.py

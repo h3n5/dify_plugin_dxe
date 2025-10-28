@@ -1,0 +1,25 @@
+identity:
+  name: "accept_agree_order"
+  author: "chen"
+  label:
+    en_US: "accept or agree order"
+    zh_Hans: "工单强制受理通过"
+description:
+  human:
+    en_US: "use mcp to accept agree order"
+    zh_Hans: "使用MCP受理同意工单"
+  llm: "use mcp to accept agree order"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "order id"
+      zh_Hans: "工单ID"
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/accept_agree_order.py

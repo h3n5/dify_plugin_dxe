@@ -1,0 +1,25 @@
+identity:
+  name: "getSign_order"
+  author: "chen"
+  label:
+    en_US: "get order sign"
+    zh_Hans: "查询工单签名"
+description:
+  human:
+    en_US: "use mcp to get order sign"
+    zh_Hans: "use mcp to get order sign"
+  llm: "use mcp to get order sign"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use id to query order sign"
+      zh_Hans: "使用工单ID查询工单签名"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/getsign_order.py

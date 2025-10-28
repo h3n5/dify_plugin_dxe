@@ -1,0 +1,35 @@
+tool: dxe_mcp_tool_event_create
+id: dxe_mcp_tool_event_create
+name: create_event
+title:
+  zh_Hans: 新增事件
+  en_US: Create Event
+
+description:
+  human:
+    zh_Hans: 创建新的事件记录
+    en_US: Create a new event record
+  llm: Tool for creating new event records
+  
+parameters:
+  - name: json_params
+    type: string
+    required: true
+    label:
+      en_US: JSON Parameters
+      zh_Hans: JSON参数
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+  
+identity:
+  name: dxe_mcp_tool_event_create
+  author: Dify
+  label:
+    zh_Hans: 新增事件
+    en_US: Create Event
+  
+extra:
+  python:
+    source: tools/event/query/create_event.py

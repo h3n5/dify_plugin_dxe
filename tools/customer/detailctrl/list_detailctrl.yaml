@@ -1,0 +1,35 @@
+identity:
+  name: "list_detailctrl"
+  author: "chen"
+  label:
+    en_US: "List Customer Detail Control Contents"
+    zh_Hans: "查询客户明细控件内容列表"
+description:
+  human:
+    en_US: "List customer detail control contents"
+    zh_Hans: "查询客户明细控件内容列表"
+  llm: "List customer detail control contents"
+parameters:
+  - name: "customerId"
+    type: "string"
+    required: true
+    label:
+      en_US: "customerId"
+      zh_Hans: "客户id"
+    human_description:
+      en_US: "id of the order"
+      zh_Hans: "客户id"
+    form: llm
+  - name: "detailCtrlTmplId"
+    type: "string"
+    required: false
+    label:
+      en_US: "detailCtrlTmplId"
+      zh_Hans: "模板id"
+    human_description:
+      en_US: "id of the template"
+      zh_Hans: "模板的id"
+    form: llm
+extra:
+  python:
+    source: tools/customer/detailctrl/list_detailctrl.py

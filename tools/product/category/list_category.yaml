@@ -1,0 +1,14 @@
+  identity:
+    name: list_category
+    author: dify
+    label:
+      zh_Hans: 获取产品类别列表
+      en_US: Get Product Category List
+  description:
+    human:
+      zh_Hans: 获取产品类别列表
+      en_US: Get product category list
+    llm: Tool for getting product category list, can query all product categories in the system
+  extra:
+    python:
+      source: tools/product/category/list_category.py

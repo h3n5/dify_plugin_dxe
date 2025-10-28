@@ -1,0 +1,45 @@
+identity:
+  name: "sparepart_type_list"
+  author: "chen"
+  label:
+    en_US: "sparepart type list"
+    zh_Hans: "备件分类列表"
+description:
+  human:
+    en_US: "use mcp to sparepart type list"
+    zh_Hans: "使用MCP查询备件分类列表"
+  llm: "use mcp to sparepart type list"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: sparepart type id
+      zh_Hans: 备件类别ID
+    human_description:
+      en_US: "sparepart type id"
+      zh_Hans: "备件类别ID"
+    form: llm
+  - name: name
+    type: string
+    required: false
+    label:
+      en_US: name
+      zh_Hans: 备件类别名称
+    human_description:
+      en_US: "name"
+      zh_Hans: "备件类别名称"
+    form: llm
+  - name: open_object_id
+    type: string
+    required: true
+    label:
+      en_US: open object id
+      zh_Hans: 开放平台对象ID
+    human_description:
+      en_US: "open object id"
+      zh_Hans: "开放平台对象ID"
+    form: llm
+extra:
+  python:
+    source: tools/sparepart/type/sparepart_type_list.py

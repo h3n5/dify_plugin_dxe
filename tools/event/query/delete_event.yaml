@@ -1,0 +1,35 @@
+tool: dxe_mcp_tool_event_delete
+id: dxe_mcp_tool_event_delete
+name: delete_event
+title:
+  zh_Hans: 删除事件
+  en_US: Delete Event
+
+description:
+  human:
+    zh_Hans: 根据事件ID删除指定事件
+    en_US: Delete event by event ID
+  llm: Tool for deleting specified events
+  
+parameters:
+  - name: id
+    label:
+      zh_Hans: 事件ID
+      en_US: Event ID
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 要删除的事件的唯一标识符
+      en_US: Unique identifier of the event to delete
+    form: llm
+  
+identity:
+  name: dxe_mcp_tool_event_delete
+  author: Dify
+  label:
+    zh_Hans: 删除事件
+    en_US: Delete Event
+  
+extra:
+  python:
+    source: tools/event/query/delete_event.py

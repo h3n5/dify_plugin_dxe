@@ -1,0 +1,55 @@
+identity:
+  name: "personal_listbypage"
+  author: "chen"
+  label:
+    en_US: "personal listbypage"
+    zh_Hans: "分页获取个人仓库列表"
+description:
+  human:
+    en_US: "use mcp to personal listbypage"
+    zh_Hans: "use mcp to personal listbypage"
+  llm: "use mcp to personal listbypage"
+parameters:
+  - name: userId
+    type: string
+    required: false
+    label:
+      en_US: userId
+      zh_Hans: 人员id
+    human_description:
+      en_US: "userId"
+      zh_Hans: "人员id"
+    form: llm
+  - name: sparePartName
+    type: string
+    required: false
+    label:
+      en_US: sparePartName
+      zh_Hans: 备件名称
+    human_description:
+      en_US: "sparePartName"
+      zh_Hans: "备件名称"
+    form: llm
+  - name: pageIndex
+    type: string
+    required: false
+    label:
+      en_US: pageIndex
+      zh_Hans: 分页查询页
+    human_description:
+      en_US: "pageIndex"
+      zh_Hans: "分页查询页"
+    form: llm
+  - name: pageSize
+    type: string
+    required: false
+    label:
+      en_US: pageSize
+      zh_Hans: 分页查询大小
+    human_description:
+      en_US: "pageSize"
+      zh_Hans: "分页查询大小"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/personal_listbypage.py

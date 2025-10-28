@@ -1,0 +1,25 @@
+identity:
+  name: "create_customer"
+  author: "chen"
+  label:
+    en_US: "create customer"
+    zh_Hans: "新增客户"
+description:
+  human:
+    en_US: "use mcp to create a new customer"
+    zh_Hans: "使用mcp新增客户"
+  llm: "use mcp to create a new customer"
+parameters:
+  - name: json_params
+    type: string
+    required: true
+    label:
+      en_US: JSON Parameters
+      zh_Hans: JSON参数
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+extra:
+  python:
+    source: tools/customer/query/create_customer.py

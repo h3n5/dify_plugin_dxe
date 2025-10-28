@@ -1,0 +1,175 @@
+identity:
+  name: DxeMcpTool_CustomerProduction_Create
+  author: dify
+  label:
+    zh_Hans: 新建产品档案
+    en_US: Create Customer Production
+description:
+  human:
+    zh_Hans: 创建新的客户产品记录
+    en_US: Create a new customer production record
+  llm: This is a tool for creating customer production records, requires product ID and other necessary information
+parameters:
+  - name: productionId
+    label:
+      zh_Hans: 产品id
+      en_US: Production ID
+    human_description:
+      en_US: "产品id"
+      zh_Hans: "Production ID"
+    type: string
+    required: true
+    form: llm
+  - name: openObjectId
+    label:
+      zh_Hans: 平台对象id
+      en_US: Platform object ID
+    human_description:
+      en_US: "平台对象id"
+      zh_Hans: "Platform object ID"
+    type: string
+    required: false
+    form: llm
+  - name: warranty_start_date
+    label:
+      zh_Hans: 报修开始时间
+      en_US: Warranty start date
+    human_description:
+      en_US: "报修开始时间"
+      zh_Hans: "Warranty start date"
+    type: string
+    required: false
+    form: llm
+  - name: warranty_end_date
+    label:
+      zh_Hans: 报修截至时间
+      en_US: Warranty end date
+    human_description:
+      en_US: "报修截至时间"
+      zh_Hans: "Warranty end date"
+    type: string
+    required: false
+    form: llm
+  - name: purchasing_date
+    label:
+      zh_Hans: 购买日期
+      en_US: Purchasing date
+    human_description:
+      en_US: "购买日期"
+      zh_Hans: "Purchasing date"
+    type: string
+    required: false
+    form: llm
+  - name: delivery_date
+    label:
+      zh_Hans: 发货日期
+      en_US: Delivery date
+    human_description:
+      en_US: "发货日期"
+      zh_Hans: "Delivery date"
+    type: string
+    required: false
+    form: llm
+  - name: install_date
+    label:
+      zh_Hans: 安装日期
+      en_US: Installation date
+    human_description:
+      en_US: "安装日期"
+      zh_Hans: "Installation date"
+    type: string
+    required: false
+    form: llm
+  - name: production_date
+    label:
+      zh_Hans: 生产日期
+      en_US: Production date
+    human_description:
+      en_US: "生产日期"
+      zh_Hans: "Production date"
+    type: string
+    required: false
+    form: llm
+  - name: customerId
+    label:
+      zh_Hans: 客户id
+      en_US: Customer ID
+    human_description:
+      en_US: "客户id"
+      zh_Hans: "Customer ID"
+    type: string
+    required: false
+    form: llm
+  - name: production_sn
+    label:
+      zh_Hans: 产品序列号
+      en_US: Production serial number
+    human_description:
+      en_US: "产品序列号"
+      zh_Hans: "Production serial number"
+    type: string
+    required: false
+    form: llm
+  - name: production_qrcode_id
+    label:
+      zh_Hans: 产品二维码id
+      en_US: Production QR code ID
+    human_description:
+      en_US: "产品二维码id"
+      zh_Hans: "Production QR code ID"
+    type: string
+    required: false
+    form: llm
+  - name: detail_addr
+    label:
+      zh_Hans: 详细地址
+      en_US: Detailed address
+    human_description:
+      en_US: "详细地址"
+      zh_Hans: "Detailed address"
+    type: string
+    required: false
+    form: llm
+  - name: longitude
+    label:
+      zh_Hans: 经纬度
+      en_US: Longitude
+    human_description:
+      en_US: "经度"
+      zh_Hans: "Longitude"
+    type: string
+    required: false
+    form: llm
+  - name: latitude
+    label:
+      zh_Hans: 经纬度
+      en_US: Latitude
+    human_description:
+      en_US: "纬度"
+      zh_Hans: "Latitude"
+    type: string
+    required: false
+    form: llm
+  - name: map_name
+    label:
+      zh_Hans: 地图地址名称
+      en_US: Map address name
+    human_description:
+      en_US: "地图地址名称"
+      zh_Hans: "Map address name"
+    type: string
+    required: false
+    form: llm
+  - name: gps_addr
+    label:
+      zh_Hans: GPS地址
+      en_US: GPS address
+    human_description:
+      en_US: "GPS地址"
+      zh_Hans: "GPS address"
+    type: string
+    required: false
+    form: llm
+extra:
+  python:
+    source: tools/customerProduction/create_customer_production.py

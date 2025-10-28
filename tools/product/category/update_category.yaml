@@ -1,0 +1,56 @@
+  identity:
+    name: update_category
+    author: dify
+    label:
+      zh_Hans: 修改产品类别
+      en_US: Update Product Category
+  description:
+    human:
+      zh_Hans: 修改指定ID的产品类别信息
+      en_US: Update product category information by ID
+    llm: Tool for updating product category information, product category ID is required
+  parameters:
+    - name: id
+      label:
+        zh_Hans: 产品类别ID
+        en_US: Product Category ID
+      type: number
+      required: true
+      human_description:
+        zh_Hans: 要修改的产品类别ID
+        en_US: Product category ID to update
+      form: llm
+    - name: name
+      label:
+        zh_Hans: 产品类别名称
+        en_US: Product Category Name
+      type: string
+      required: false
+      human_description:
+        zh_Hans: 产品类别的名称
+        en_US: Name of the product category
+      form: llm
+    - name: productionTmpl_id
+      label:
+        zh_Hans: 产品模板ID
+        en_US: Product Template ID
+      type: string
+      required: false
+      human_description:
+        zh_Hans: 关联的产品模板ID
+        en_US: Associated product template ID
+      form: llm
+    - name: open_object_id
+      label:
+        zh_Hans: 开放平台对象ID
+        en_US: Open Platform Object ID
+      type: string
+      required: false
+      human_description:
+        zh_Hans: 开放平台中的对象ID
+        en_US: Object ID in open platform
+      form: llm
+
+  extra:
+    python:
+      source: tools/product/category/update_category.py

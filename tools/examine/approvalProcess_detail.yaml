@@ -1,0 +1,25 @@
+identity:
+  name: "approval_process_detail"
+  author: "chen"
+  label:
+    en_US: "approvalProcess detail"
+    zh_Hans: "审批实例详情"
+description:
+  human:
+    en_US: "use mcp to approvalProcess detail"
+    zh_Hans: "使用MCP查询审批实例详情"
+  llm: "use mcp to approvalProcess  detail"
+parameters:
+  - name: fk_t_approval_instance_id
+    type: string
+    required: false
+    label:
+      en_US:  id
+      zh_Hans: 审批实例ID
+    human_description:
+      en_US: "id"
+      zh_Hans: "审批实例ID"
+    form: llm
+extra:
+  python:
+    source: tools/examine/approvalProcess_detail.py

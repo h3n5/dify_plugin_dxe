@@ -1,0 +1,45 @@
+identity:
+  name: "designate_order"
+  author: "chen"
+  label:
+    en_US: "designate order"
+    zh_Hans: "指派（改派）工单"
+description:
+  human:
+    en_US: "use mcp to designate order"
+    zh_Hans: "使用MC指派或改派工单"
+  llm: "use mcp to designate order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: visitUser
+    type: string
+    required: true
+    label:
+      en_US: visitUser
+      zh_Hans: 负责人
+    human_description:
+      en_US: 'visitUser must be json object , like {"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+      zh_Hans: '负责人定义的JSON对象，例如：{"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+    form: llm
+  - name: coordinationUsers
+    type: string
+    required: false
+    label:
+      en_US: coordinationUsers
+      zh_Hans: 协同人
+    human_description:
+      en_US: 'coordinationUsers must be json array , like [{"dt_userId":"业务系统用户id1","phone":"手机号1"},{"dt_userId":"业务系统用户id2","phone":"手机号2"}]'
+      zh_Hans: '协同人定义的JSON数组，例如：[{"dt_userId":"业务系统用户id1","phone":"手机号1"},{"dt_userId":"业务系统用户id2","phone":"手机号2"}]'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/designate_order.py

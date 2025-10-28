@@ -1,0 +1,55 @@
+identity:
+  name: "orderreturn_order"
+  author: "chen"
+  label:
+    en_US: "order return"
+    zh_Hans: "工单退回"
+description:
+  human:
+    en_US: "use mcp to order return"
+    zh_Hans: "使用MCP工单退回"
+  llm: "use mcp to order return"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: remark
+    type: string
+    required: false
+    label:
+      en_US: remark
+      zh_Hans: 备注
+    human_description:
+      en_US: "remark"
+      zh_Hans: "备注"
+    form: llm
+  - name: type
+    type: string
+    required: false
+    label:
+      en_US: type
+      zh_Hans: 退回类型
+    human_description:
+      en_US: "type"
+      zh_Hans: "退回类型 1、重新填写信息;2、退回到待指派环节;3、退回到待接单环节"
+    form: llm
+  - name: takeOrderUser
+    type: string
+    required: true
+    label:
+      en_US: takeOrderUser
+      zh_Hans: 操作人
+    human_description:
+      en_US: 'takeOrderUser must be json object , like {"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+      zh_Hans: '操作人定义的JSON对象，例如：{"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/orderreturn_order.py

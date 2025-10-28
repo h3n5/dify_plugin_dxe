@@ -1,0 +1,25 @@
+identity:
+  name: "get_ProductTmplInfo"
+  author: "chen"
+  label:
+    en_US: "get_ProductTmplInfo"
+    zh_Hans: "获取产品模板详情"
+description:
+  human:
+    en_US: "use mcp to get get_ProductTmplInfo"
+    zh_Hans: "use mcp to get get_ProductTmplInfo"
+  llm: "use mcp to get get_ProductTmplInfo"
+parameters:
+  - name: "id"
+    type: "string"
+    required: true
+    label:
+      en_US: "id"
+      zh_Hans: "模板id"
+    human_description:
+      en_US: "id of the template"
+      zh_Hans: "模板的id"
+    form: llm
+extra:
+  python:
+    source: tools/tmpl/get_ProductTmplInfo.py

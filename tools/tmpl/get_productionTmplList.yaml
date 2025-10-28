@@ -1,0 +1,14 @@
+identity:
+  name: "get_productionTmplList"
+  author: "chen"
+  label:
+    en_US: "get productionTmplList"
+    zh_Hans: "获取产品模板列表"
+description:
+  human:
+    en_US: "use mcp to get productionTmplList"
+    zh_Hans: "use mcp to get productionTmplList"
+  llm: "use mcp to get productionTmplList"
+extra:
+  python:
+    source: tools/tmpl/get_productionTmplList.py

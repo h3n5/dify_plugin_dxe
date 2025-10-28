@@ -1,0 +1,35 @@
+identity:
+  name: DxeMcpTool_CustomerProduction_Get
+  author: dify
+  label:
+    zh_Hans: 获取产品档案详情
+    en_US: Get Customer Production Details
+description:
+  human:
+    zh_Hans: 根据ID或开放对象ID查询指定的客户产品记录详情
+    en_US: Get details of a specified customer production record by ID or openObjectId
+  llm: This is a tool for getting customer production record details, requires record ID or openObjectId (either one)
+parameters:
+  - name: id
+    label:
+      zh_Hans: 产品档案id
+      en_US: Customer production id
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 产品档案id，与openObjectId二选一
+      en_US: Customer production id, choose either id or openObjectId
+    form: llm
+  - name: openObjectId
+    label:
+      zh_Hans: 开放对象id
+      en_US: Open object id
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 开放对象id，与id二选一
+      en_US: Open object id, choose either id or openObjectId
+    form: llm
+extra:
+  python:
+    source: tools/customerProduction/get_customer_production.py

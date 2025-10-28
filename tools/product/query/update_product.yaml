@@ -1,0 +1,65 @@
+identity:
+  name: product_query_update
+  author: dify
+  label:
+    zh_Hans: 产品管理
+    en_US: Product Management
+description:
+  human:
+    zh_Hans: 修改产品信息
+    en_US: Update product information
+  llm: This is a tool for updating product information, please provide necessary product information to update product data
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      zh_Hans: 产品ID
+      en_US: Product ID
+    human_description:
+      zh_Hans: 产品的唯一标识符
+      en_US: Unique identifier of the product
+    form: llm
+  - name: name
+    type: string
+    required: true
+    label:
+      zh_Hans: 产品名称
+      en_US: Product name
+    human_description:
+      zh_Hans: 产品的名称
+      en_US: Name of the product
+    form: llm
+  - name: code
+    type: string
+    required: true
+    label:
+      zh_Hans: 产品编号
+      en_US: Product code
+    human_description:
+      zh_Hans: 产品的编号
+      en_US: Code of the product
+    form: llm
+  - name: productionCategoryId
+    type: string
+    required: true
+    label:
+      zh_Hans: 产品类别ID
+      en_US: Product category ID
+    human_description:
+      zh_Hans: 产品所属类别的ID
+      en_US: ID of the product category
+    form: llm
+  - name: open_object_id
+    type: string
+    required: false
+    label:
+      zh_Hans: 开放平台对象ID
+      en_US: Open platform object ID
+    human_description:
+      zh_Hans: 开放平台中产品的对象ID
+      en_US: Object ID of the product in the open platform
+    form: llm
+extra:
+  python:
+    source: tools/product/query/update_product.py

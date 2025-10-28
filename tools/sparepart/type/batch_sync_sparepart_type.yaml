@@ -1,0 +1,25 @@
+identity:
+  name: "batch_sync_sparepart_type"
+  author: "chen"
+  label:
+    en_US: "batch sync sparepart type"
+    zh_Hans: "批量同步备件类别"
+description:
+  human:
+    en_US: "use mcp to  batch sync sparepart type "
+    zh_Hans: "批量同步备件类别"
+  llm: "use mcp to batch sync sparepart type "
+parameters:
+  - name: SpareparTypetList
+    type: string
+    required: true
+    label:
+      en_US: SpareparTypetList
+      zh_Hans: 备件类别列表
+    human_description:
+      en_US: 'SpareparTypetList must be json array , like [{"name":"分类","openObjectId":"客户ID","parentOpenObjectId":"父级id"}]'
+      zh_Hans: '产品档案列表定义的JSON数组，例如：[{"name":"产品","openObjectId":"客户ID","parentOpenObjectId":"父级id"}]'
+    form: llm
+extra:
+  python:
+    source: tools/sparepart/type/batch_sync_sparepart_type.py

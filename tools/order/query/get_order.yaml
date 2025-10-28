@@ -1,0 +1,55 @@
+identity:
+  name: "get_order"
+  author: "chen"
+  label:
+    en_US: "get order"
+    zh_Hans: "查询工单"
+description:
+  human:
+    en_US: "use mcp to get order"
+    zh_Hans: "use mcp to get order"
+  llm: "use mcp to get order"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use id to query order"
+      zh_Hans: "使用工单ID查询工单"
+    form: llm
+  - name: open_object_id
+    type: string
+    required: false
+    label:
+      en_US: open_object_id
+      zh_Hans: 开放对象ID
+    human_description:
+      en_US: "use open_object_id to query order"
+      zh_Hans: "使用开放对象ID查询工单"
+    form: llm
+  - name: order_no
+    type: string
+    required: false
+    label:
+      en_US: order_no
+      zh_Hans: 工单号
+    human_description:
+      en_US: "use order_no to query order"
+      zh_Hans: "使用工单号查询工单"
+    form: llm
+  - name: filters
+    type: string
+    required: false
+    label:
+      en_US: filters
+      zh_Hans: 查询过滤条件
+    human_description:
+      en_US: "use filter to query order"
+      zh_Hans: "使用查询过滤条件查询工单"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/get_order.py

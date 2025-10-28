@@ -1,0 +1,35 @@
+tool: dxe_mcp_tool_event_detailctrl_update
+id: dxe_mcp_tool_event_detailctrl_update
+name: update_detailctrl
+title:
+  zh_Hans: 修改明细控件内容
+  en_US: Update Event Detail Control Content
+  
+description:
+  human:
+    zh_Hans: 修改指定ID的事件明细控件内容
+    en_US: Update event detail control content by ID
+  llm: Tool for updating event detail control content by ID
+  
+parameters:
+  - name: fields
+    type: string
+    required: true
+    label:
+      en_US: fields
+      zh_Hans: 字段
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+  
+identity:
+  name: dxe_mcp_tool_event_detailctrl_update
+  author: Dify
+  label:
+    zh_Hans: 修改明细控件内容
+    en_US: Update Event Detail Control Content
+  
+extra:
+  python:
+    source: tools/event/detailctrl/update_detailctrl.py

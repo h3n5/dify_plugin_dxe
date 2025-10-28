@@ -1,0 +1,35 @@
+identity:
+  name: "central_total"
+  author: "chen"
+  label:
+    en_US: "central total"
+    zh_Hans: "分页获取总仓库总数"
+description:
+  human:
+    en_US: "use mcp to central total"
+    zh_Hans: "use mcp to central total"
+  llm: "use mcp to central total"
+parameters:
+  - name: warehouseId
+    type: string
+    required: false
+    label:
+      en_US: warehouseId
+      zh_Hans: 仓库id
+    human_description:
+      en_US: "warehouseId"
+      zh_Hans: "仓库id"
+    form: llm
+  - name: sparePartName
+    type: string
+    required: false
+    label:
+      en_US: sparePartName
+      zh_Hans: 备件名称
+    human_description:
+      en_US: "sparePartName"
+      zh_Hans: "备件名称"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/central_total.py

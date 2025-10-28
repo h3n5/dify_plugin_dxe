@@ -1,0 +1,15 @@
+identity:
+  name: "total_warehouse"
+  author: "chen"
+  label:
+    en_US: "total warehouse"
+    zh_Hans: "查询备件仓库总数"
+description:
+  human:
+    en_US: "use mcp to total warehouse"
+    zh_Hans: "use mcp to total warehouse"
+  llm: "use mcp to total warehouse"
+parameters:
+extra:
+  python:
+    source: tools/inventory/warehouse/total_warehouse.py

@@ -1,0 +1,65 @@
+identity:
+  name: "update_user"
+  author: "zhz"
+  label:
+    en_US: "update user"
+    zh_Hans: "修改用户"
+description:
+  human:
+    en_US: "use mcp to update user"
+    zh_Hans: "使用MCP修改用户"
+  llm: "use mcp to update user"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: id
+      zh_Hans: 用户ID
+    human_description:
+      en_US: "Choose between ID and dt_userId"
+      zh_Hans: "id和dt_userId二选一"
+    form: llm
+  - name: dt_userId
+    type: string
+    required: false
+    label:
+      en_US: dt_userId
+      zh_Hans: dt_userId
+    human_description:
+      en_US: "Choose between ID and dt_userId"
+      zh_Hans: "id和dt_userId二选一"
+    form: llm
+  - name: phone
+    type: string
+    required: false
+    label:
+      en_US: phone
+      zh_Hans: 电话
+    human_description:
+      en_US: "phone"
+      zh_Hans: "电话"
+    form: llm
+  - name: email
+    type: string
+    required: false
+    label:
+      en_US: email
+      zh_Hans: 邮箱
+    human_description:
+      en_US: "email"
+      zh_Hans: "邮箱"
+    form: llm
+  - name: skill_label
+    type: string
+    required: false
+    label:
+      en_US: skill_label
+      zh_Hans: 技能标签(多个用逗号隔开)
+    human_description:
+      en_US: "skill_label"
+      zh_Hans: "技能标签(多个用逗号隔开)"
+    form: llm
+extra:
+  python:
+    source: tools/org/user/update_user.py

@@ -1,0 +1,25 @@
+identity:
+  name: "restore_order"
+  author: "chen"
+  label:
+    en_US: "restore order"
+    zh_Hans: "工单继续服务"
+description:
+  human:
+    en_US: "use mcp to restore order"
+    zh_Hans: "使用MCP继续服务工单"
+  llm: "use mcp to restore order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/restore_order.py

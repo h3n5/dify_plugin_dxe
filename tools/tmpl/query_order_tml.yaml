@@ -1,0 +1,14 @@
+identity:
+  name: "query_order_tml"
+  author: "chen"
+  label:
+    en_US: "query order template"
+    zh_Hans: "查询工单模板"
+description:
+  human:
+    en_US: "use mcp to query order template"
+    zh_Hans: "use mcp to query order template"
+  llm: "use mcp to create order"
+extra:
+  python:
+    source: tools/tmpl/query_order_tml.py

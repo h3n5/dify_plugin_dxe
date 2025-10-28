@@ -1,0 +1,25 @@
+identity:
+  name: "knowledege_faq_detail"
+  author: "chen"
+  label:
+    en_US: "knowledge faq  detail"
+    zh_Hans: "faq详情"
+description:
+  human:
+    en_US: "use mcp to knowledge faq  detail"
+    zh_Hans: "使用MCP查询知识库faq详情"
+  llm: "use mcp to sparepart  detail"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: faq id
+      zh_Hans: faq Id
+    human_description:
+      en_US: "faq id"
+      zh_Hans: "faq Id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/faq/knowledge_faq_detail.py

@@ -1,0 +1,39 @@
+id: list_event_detailctrl
+name:
+  zh_Hans: 查询事件明细控件内容列表
+  en_US: Query Event Detail Control List
+identity:
+  name: list_event_detailctrl
+  author: dify
+  label:
+    zh_Hans: 查询事件明细控件内容列表
+    en_US: Query Event Detail Control List
+description:
+  human:
+    zh_Hans: 查询事件明细控件的内容列表
+    en_US: Query event detail control content list
+  llm: Query event detail control content list by calling API
+parameters:
+  - name: eventId
+    label:
+      zh_Hans: 事件ID
+      en_US: Event ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 事件的唯一标识符，用于筛选特定事件的明细控件内容
+      en_US: The unique identifier of event for filtering detail control content
+    form: llm
+  - name: detailCtrlTmplId
+    label:
+      zh_Hans: 明细控件模板id
+      en_US: Detail Control ID
+    type: string
+    required: false
+    human_description:
+      zh_Hans: 明细控件的唯一标识符，用于筛选特定明细控件的内容
+      en_US: The unique identifier of detail control for filtering its content
+    form: llm
+extra:
+  python:
+    source: tools/event/detailctrl/list_detailctrl.py

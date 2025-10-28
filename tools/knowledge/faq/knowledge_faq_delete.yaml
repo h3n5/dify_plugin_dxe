@@ -1,0 +1,25 @@
+identity:
+  name: "knowledege_faq_delete"
+  author: "chen"
+  label:
+    en_US: "knowledge faq  delete"
+    zh_Hans: "删除faq"
+description:
+  human:
+    en_US: "use mcp to knowledge faq  delete"
+    zh_Hans: "使用MCP删除faq"
+  llm: "use mcp to sparepart  detail"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: faq id
+      zh_Hans: faq Id
+    human_description:
+      en_US: "faq id"
+      zh_Hans: "faq Id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/faq/knowledge_faq_delete.py

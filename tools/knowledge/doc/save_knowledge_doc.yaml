@@ -1,0 +1,25 @@
+identity:
+  name: "save_knowledge_doc"
+  author: "chen"
+  label:
+    en_US: "save knowledge doc"
+    zh_Hans: "新建或保存知识库doc"
+description:
+  human:
+    en_US: "use mcp to save knowledge doc"
+    zh_Hans: "使用MCP新建或保存知识库doc"
+  llm: "use mcp to save knowledge doc"
+parameters:
+  - name: fields
+    type: string
+    required: true
+    label:
+      en_US: fields
+      zh_Hans: 字段
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"name","value":"faq名称"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"name","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/doc/save_knowledge_doc.py

@@ -1,0 +1,25 @@
+identity:
+  name: "upload_file"
+  author: "chen"
+  label:
+    en_US: "upload file"
+    zh_Hans: "上传文件"
+description:
+  human:
+    en_US: "use mcp to upload file"
+    zh_Hans: "上传文件"
+  llm: "use mcp to upload file"
+parameters:
+  - name: file
+    type: file
+    required: true
+    label:
+      en_US: file
+      zh_Hans: 文件
+    human_description:
+      en_US: "use mcp to upload file"
+      zh_Hans: "上传文件"
+    form: llm
+extra:
+  python:
+    source: tools/common/upload_file.py

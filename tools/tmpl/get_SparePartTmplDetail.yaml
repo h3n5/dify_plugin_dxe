@@ -1,0 +1,14 @@
+identity:
+  name: "get_SparePartTmplDetail"
+  author: "chen"
+  label:
+    en_US: "get_SparePartTmplDetail"
+    zh_Hans: "获取备件模板详情"
+description:
+  human:
+    en_US: "use mcp to get get_SparePartTmplDetail"
+    zh_Hans: "use mcp to get get_SparePartTmplDetail"
+  llm: "use mcp to get get_SparePartTmplDetail"
+extra:
+  python:
+    source: tools/tmpl/get_SparePartTmplDetail.py

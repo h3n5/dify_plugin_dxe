@@ -1,0 +1,25 @@
+identity:
+  name: "personal_apply"
+  author: "chen"
+  label:
+    en_US: "personal apply"
+    zh_Hans: "个人备件申领"
+description:
+  human:
+    en_US: "use mcp to personal apply"
+    zh_Hans: "使用MCP个人备件申领"
+  llm: "use mcp to personal apply"
+parameters:
+  - name: fields
+    type: string
+    required: true
+    label:
+      en_US: fields
+      zh_Hans: 字段
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/personal_apply.py

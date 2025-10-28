@@ -1,0 +1,25 @@
+identity:
+  name: "get_ReceiptTmplInfo"
+  author: "chen"
+  label:
+    en_US: "get ReceiptTmplInfo"
+    zh_Hans: "获取回执模板详情"
+description:
+  human:
+    en_US: "use mcp to get ReceiptTmplInfo"
+    zh_Hans: "use mcp to get ReceiptTmplInfo"
+  llm: "use mcp to get ReceiptTmplInfo"
+parameters:
+  - name: "id"
+    type: "string"
+    required: true
+    label:
+      en_US: "id"
+      zh_Hans: "模板id"
+    human_description:
+      en_US: "id of the template"
+      zh_Hans: "模板的id"
+    form: llm
+extra:
+  python:
+    source: tools/tmpl/get_ReceiptTmplInfo.py

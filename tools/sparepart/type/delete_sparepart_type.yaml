@@ -1,0 +1,25 @@
+identity:
+  name: "delete_sparepart_type"
+  author: "chen"
+  label:
+    en_US: "delete sparepart type"
+    zh_Hans: "删除备件分类"
+description:
+  human:
+    en_US: "use mcp to  delete sparepart type "
+    zh_Hans: "删除备件分类"
+  llm: "use mcp to delete sparepart type "
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: sparepart type id
+      zh_Hans: 备件类别ID
+    human_description:
+      en_US: "sparepart type id"
+      zh_Hans: "备件类别ID"
+    form: llm
+extra:
+  python:
+    source: tools/sparepart/type/delete_sparepart_type.py

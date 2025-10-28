@@ -1,0 +1,25 @@
+identity:
+  name: "sparepart_examine_get"
+  author: "chen"
+  label:
+    en_US: "sparepart examine get"
+    zh_Hans: "根据开放平台对象id获取备件审批单信息"
+description:
+  human:
+    en_US: "use mcp tosparepart examine get"
+    zh_Hans: "使用MCPsparepart examine get"
+  llm: "use mcp to  tosparepart examine get"
+parameters:
+  - name: open_object_id
+    type: string
+    required: false
+    label:
+      en_US: open object id
+      zh_Hans: open object id
+    human_description:
+      en_US: "open object id"
+      zh_Hans: "open object id"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartapply/sparepart_examine_get.py

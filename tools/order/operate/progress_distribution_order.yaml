@@ -1,0 +1,35 @@
+identity:
+  name: "process_distribution_order"
+  author: "chen"
+  label:
+    en_US: "process distribution order"
+    zh_Hans: "工单进度分配"
+description:
+  human:
+    en_US: "use mcp to process distribution order"
+    zh_Hans: "使用MCP工单进度分配"
+  llm: "use mcp to process distribution order"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: distributionList
+    type: string
+    required: false
+    label:
+      en_US: distributionList
+      zh_Hans: 进度分配列表
+    human_description:
+      en_US: 'distributionList must be json array , like [{"nodeTmplId": "进度ID1","distributionUsers":[{"dt_userId":"业务系统用户id1","phone":"手机号1"},{"dt_userId":"业务系统用户id2","phone":"手机号2"}]},{"nodeTmplId": "进度ID2","distributionUsers":[{"dt_userId":"业务系统用户id3","phone":"手机号3"},{"dt_userId":"业务系统用户id4","phone":"手机号4"}]}]'
+      zh_Hans: '进度分配列表定义的JSON数组，例如：[{"nodeTmplId": "进度ID1","distributionUsers":[{"dt_userId":"业务系统用户id1","phone":"手机号1"},{"dt_userId":"业务系统用户id2","phone":"手机号2"}]},{"nodeTmplId": "进度ID2","distributionUsers":[{"dt_userId":"业务系统用户id3","phone":"手机号3"},{"dt_userId":"业务系统用户id4","phone":"手机号4"}]}]'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/progress_distribution_order.py

@@ -1,0 +1,26 @@
+  identity:
+    name: delete_category
+    author: dify
+    label:
+      zh_Hans: 删除产品类别
+      en_US: Delete Product Category
+  description:
+    human:
+      zh_Hans: 删除指定ID的产品类别
+      en_US: Delete product category by ID
+    llm: Tool for deleting product categories, deletes based on product category ID
+  parameters:
+    - name: id
+      label:
+        zh_Hans: 产品类别ID
+        en_US: Product Category ID
+      type: number
+      required: true
+      human_description:
+        zh_Hans: 要删除的产品类别的唯一标识
+        en_US: The unique identifier of the product category to delete
+      form: llm
+
+  extra:
+    python:
+      source: tools/product/category/delete_category.py

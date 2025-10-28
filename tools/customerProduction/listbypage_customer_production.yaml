@@ -1,0 +1,37 @@
+identity:
+  name: DxeMcpTool_CustomerProduction_ListByPage
+  author: dify
+  label:
+    zh_Hans: 分页查询产品档案列表
+    en_US: List Customer Production by Page
+description:
+  human:
+    zh_Hans: 分页查询客户产品记录列表
+    en_US: List customer production records with pagination
+  llm: This is a tool for querying customer production records with pagination, requires page index and page size
+parameters:
+  - name: pageIndex
+    label:
+      zh_Hans: 页码
+      en_US: Page index
+    type: string
+    required: true
+    default: 1
+    human_description:
+      zh_Hans: 页码，从1开始
+      en_US: Page index, starting from 1
+    form: llm
+  - name: pageSize
+    label:
+      zh_Hans: 每页记录数
+      en_US: Page size
+    type: string
+    required: true
+    default: 20
+    human_description:
+      zh_Hans: 每页返回的记录数
+      en_US: Number of records per page
+    form: llm
+extra:
+  python:
+    source: tools/customerProduction/listbypage_customer_production.py

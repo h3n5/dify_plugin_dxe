@@ -1,0 +1,14 @@
+identity:
+  name: "get_eventTmplList"
+  author: "chen"
+  label:
+    en_US: "get eventTmplList"
+    zh_Hans: "获取事件模板列表"
+description:
+  human:
+    en_US: "use mcp to get eventTmplList"
+    zh_Hans: "use mcp to get eventTmplList"
+  llm: "use mcp to get eventTmplList"
+extra:
+  python:
+    source: tools/tmpl/get_eventTmplList.py

@@ -1,0 +1,35 @@
+identity:
+  name: "get_order_detailctrl_list"
+  author: "chen"
+  label:
+    en_US: "get order detailctrl list"
+    zh_Hans: "查询工单明细控件列表"
+description:
+  human:
+    en_US: "use mcp to get order detailctrl list"
+    zh_Hans: "use mcp to get order detailctrl list"
+  llm: "use mcp to get order detailctrl list"
+parameters:
+  - name: "orderId"
+    type: "string"
+    required: true
+    label:
+      en_US: "orderId"
+      zh_Hans: "工单id"
+    human_description:
+      en_US: "id of the order"
+      zh_Hans: "工单的id"
+    form: llm
+  - name: "detailCtrlTmplId"
+    type: "string"
+    required: false
+    label:
+      en_US: "detailCtrlTmplId"
+      zh_Hans: "模板id"
+    human_description:
+      en_US: "id of the template"
+      zh_Hans: "模板的id"
+    form: llm
+extra:
+  python:
+    source: tools/order/detailctrl/list.py

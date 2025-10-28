@@ -1,0 +1,35 @@
+identity:
+  name: "logDetails_order"
+  author: "chen"
+  label:
+    en_US: "get order log details"
+    zh_Hans: "查询工单日志修改记录"
+description:
+  human:
+    en_US: "use mcp to get order log details"
+    zh_Hans: "use mcp to get order log details"
+  llm: "use mcp to get order log details"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use id to query order log details"
+      zh_Hans: "使用工单ID查询工单日志详情"
+    form: llm
+  - name: logId
+    type: string
+    required: true
+    label:
+      en_US: logId
+      zh_Hans: 工单日志ID
+    human_description:
+      en_US: "use log id to query order log details"
+      zh_Hans: "使用工单日志ID查询工单日志详情"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/logdetails_order.py

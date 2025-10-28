@@ -1,0 +1,25 @@
+identity:
+  name: "query_order_tml_detail"
+  author: "chen"
+  label:
+    en_US: "query order template detail"
+    zh_Hans: "查询工单模板详情"
+description:
+  human:
+    en_US: "use mcp to query order template detail"
+    zh_Hans: "use mcp to query order template detail"
+  llm: "use mcp to create order"
+parameters:
+  - name: tmplId
+    type: string
+    required: true
+    label:
+      en_US: template id
+      zh_Hans: 模板ID
+    human_description:
+      en_US: "template id"
+      zh_Hans: "模板ID"
+    form: llm
+extra:
+  python:
+    source: tools/tmpl/query_order_tml_detail.py

@@ -1,0 +1,25 @@
+identity:
+  name: "logList_order"
+  author: "chen"
+  label:
+    en_US: "get order log list"
+    zh_Hans: "查询工单日志列表"
+description:
+  human:
+    en_US: "use mcp to get order log list"
+    zh_Hans: "use mcp to get order log list"
+  llm: "use mcp to get order log list"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use id to query order log list"
+      zh_Hans: "使用工单ID查询工单日志列表"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/loglist_order.py

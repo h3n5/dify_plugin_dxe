@@ -1,0 +1,35 @@
+identity:
+  name: "create_order"
+  author: "chen"
+  label:
+    en_US: "create order"
+    zh_Hans: "新建工单"
+description:
+  human:
+    en_US: "use mcp to create order"
+    zh_Hans: "使用MCP新建工单"
+  llm: "use mcp to create order"
+parameters:
+  - name: tmplId
+    type: string
+    required: true
+    label:
+      en_US: template id
+      zh_Hans: 模板ID
+    human_description:
+      en_US: "use tmplId to create order"
+      zh_Hans: "使用工单模板ID新建工单"
+    form: llm
+  - name: fields
+    type: string
+    required: true
+    label:
+      en_US: fields
+      zh_Hans: 字段
+    human_description:
+      en_US: 'fields must be json array , like [{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+      zh_Hans: '字段定义的JSON数组，例如：[{"name":"字段1","value":"text"},{"name":"字段2","value":"number"}]'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/create_order.py

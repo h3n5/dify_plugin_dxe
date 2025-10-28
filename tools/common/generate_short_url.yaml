@@ -1,0 +1,25 @@
+identity:
+  name: "generate_short_url"
+  author: "zhz"
+  label:
+    en_US: "generate short url"
+    zh_Hans: "生成短地址"
+description:
+  human:
+    en_US: "use mcp to generate short url"
+    zh_Hans: "使用MCP生成短地址"
+  llm: "use mcp to generate short url"
+parameters:
+  - name: native_url
+    type: string
+    required: true
+    label:
+      en_US: native url
+      zh_Hans: 本地链接
+    human_description:
+      en_US: "native url"
+      zh_Hans: "本地链接"
+    form: llm
+extra:
+  python:
+    source: tools/common/generate_short_url.py

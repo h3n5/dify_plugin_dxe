@@ -1,0 +1,56 @@
+identity:
+  author: dify
+  label:
+    en_US: Batch Sync Product Category
+    zh_Hans: 批量同步产品类别
+  name: batch_sync_category
+description:
+  human:
+    en_US: Batch sync product category information
+    zh_Hans: 批量同步产品类别信息
+  llm: Tool for batch synchronizing product category information, supporting creation or updating of multiple product categories
+
+parameters:
+  - name: name
+    type: string
+    human_description:
+      en_US: The name of the product category
+      zh_Hans: 产品类别的名称
+    label:
+      en_US: Product Category Name
+      zh_Hans: 产品类别名称
+    required: true
+    form: llm
+  - name: openObjectId
+    human_description:
+      en_US: The unique identifier of the product category in the open platform
+      zh_Hans: 产品类别在开放平台中的唯一标识
+    label:
+      en_US: Open Platform Object ID
+      zh_Hans: 开放平台对象ID
+    required: true
+    type: string
+    form: llm
+  - name: parentOpenObjectId
+    human_description:
+      en_US: Open platform ID of the parent product category, leave blank if there is no parent
+      zh_Hans: 父级产品类别的开放平台ID，如无父级则不填
+    label:
+      en_US: Parent Open Platform Object ID
+      zh_Hans: 父级开放平台对象ID
+    required: false
+    type: string
+    form: llm
+  - name: productCategoryList
+    human_description:
+      en_US: List of product categories to synchronize, each containing name, open platform ID, and optional parent ID
+      zh_Hans: 要同步的产品类别列表，每个类别包含名称、开放平台ID和可选的父级ID
+    label:
+      en_US: Product Category List
+      zh_Hans: 产品类别列表
+    required: true
+    type: string
+    form: llm
+extra:
+  python:
+    source: tools/product/category/batch_sync_category.py

@@ -1,0 +1,35 @@
+identity:
+  name: "listbypage_sparepart"
+  author: "chen"
+  label:
+    en_US: "listbypage sparepart"
+    zh_Hans: "分页查询备件信息列表"
+description:
+  human:
+    en_US: "use mcp to listbypage sparepart"
+    zh_Hans: "use mcp to listbypage sparepart"
+  llm: "use mcp to listbypage sparepart"
+parameters:
+  - name: pageIndex
+    type: string
+    required: true
+    label:
+      en_US: pageIndex
+      zh_Hans: 页码
+    human_description:
+      en_US: "use pageIndex to query order"
+      zh_Hans: "使用页码查询工单"
+    form: llm
+  - name: pageSize
+    type: string
+    required: true
+    label:
+      en_US: pageSize
+      zh_Hans: 每页数量
+    human_description:
+      en_US: "use pageSize to query order"
+      zh_Hans: "使用每页数量查询工单"
+    form: llm
+extra:
+  python:
+    source: tools/sparepart/listbypage_sparepart.py

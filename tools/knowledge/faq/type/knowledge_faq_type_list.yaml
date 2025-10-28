@@ -1,0 +1,25 @@
+identity:
+  name: "knowledge_faq_type_list"
+  author: "chen"
+  label:
+    en_US: "knowledge faq type list"
+    zh_Hans: "获取faq类型列表"
+description:
+  human:
+    en_US: "use mcp to knowledge faq type list"
+    zh_Hans: "使用MCP获取faq类型列表"
+  llm: "use mcp to knowledge faq type list"
+parameters:
+  - name: parentId
+    type: string
+    required: true
+    label:
+      en_US: parentId
+      zh_Hans: 父级id
+    human_description:
+      en_US: "parentId"
+      zh_Hans: "父级id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/faq/type/knowledge_faq_type_list.py

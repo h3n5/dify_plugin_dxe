@@ -1,0 +1,54 @@
+identity:
+  name: "warehouse_create"
+  author: "chen"
+  label:
+    en_US: "warehouse create"
+    zh_Hans: "新建编辑备件仓库"
+description:
+  human:
+    en_US: "use mcp to warehouse create"
+    zh_Hans: "使用MCP新建编辑备件仓库"
+  llm: "use mcp to warehouse create"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: id
+      zh_Hans: 字段
+    human_description:
+      en_US: 'id'
+      zh_Hans: 'id（编辑仓库时必填）'
+    form: llm
+  - name: detail_addr
+    type: string
+    required: false
+    label:
+      en_US: detail_addr
+      zh_Hans: 详细地址
+    human_description:
+      en_US: 'detail_addr'
+      zh_Hans: '详细地址'
+    form: llm
+  - name: name
+    type: string
+    required: false
+    label:
+      en_US: name
+      zh_Hans: 仓库名称
+    human_description:
+      en_US: 'name'
+      zh_Hans: '仓库名称'
+  - name: principalList
+    type: string
+    required: false
+    label:
+      en_US: principalList
+      zh_Hans: 仓库负责人
+    human_description:
+      en_US: 'principalList'
+      zh_Hans: '仓库负责人'
+    form: llm
+extra:
+  python:
+    source: tools/inventory/warehouse/create_warehouse.py

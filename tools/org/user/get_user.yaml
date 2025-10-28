@@ -1,0 +1,35 @@
+identity:
+  name: "get_user"
+  author: "zhz"
+  label:
+    en_US: "get user"
+    zh_Hans: "查询用户详情"
+description:
+  human:
+    en_US: "use mcp to get user"
+    zh_Hans: "使用MCP查询用户详情"
+  llm: "use mcp to get user"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: id
+      zh_Hans: 用户ID
+    human_description:
+      en_US: "Choose between ID and dt_userId"
+      zh_Hans: "id和dt_userId二选一"
+    form: llm
+  - name: dt_userId
+    type: string
+    required: false
+    label:
+      en_US: dt_userId
+      zh_Hans: dt_userId
+    human_description:
+      en_US: "Choose between ID and dt_userId"
+      zh_Hans: "id和dt_userId二选一"
+    form: llm
+extra:
+  python:
+    source: tools/org/user/get_user.py

@@ -1,0 +1,25 @@
+identity:
+  name: DxeMcpTool_CustomerProduction_Delete
+  author: dify
+  label:
+    zh_Hans: 删除产品档案
+    en_US: Delete Customer Production
+description:
+  human:
+    zh_Hans: 根据ID删除指定的客户生产记录
+    en_US: Delete a specified customer production record by ID
+  llm: This is a tool for deleting customer production records, requires record ID
+parameters:
+  - name: id
+    label:
+      zh_Hans: 产品档案Id
+      en_US: Customer production ID
+    human_description:
+      en_US: "产品档案Id"
+      zh_Hans: "Customer production ID"
+    type: string
+    required: true
+    form: llm
+extra:
+  python:
+    source: tools/customerProduction/delete_customer_production.py

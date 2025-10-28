@@ -1,0 +1,25 @@
+identity:
+  name: "knowledege_doc_detail"
+  author: "chen"
+  label:
+    en_US: "knowledge doc  detail"
+    zh_Hans: "doc详情"
+description:
+  human:
+    en_US: "use mcp to knowledge doc  detail"
+    zh_Hans: "使用MCP查询知识库doc详情"
+  llm: "use mcp to doc  detail"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: doc id
+      zh_Hans: doc Id
+    human_description:
+      en_US: "doc id"
+      zh_Hans: "doc Id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/doc/knowledge_doc_detail.py

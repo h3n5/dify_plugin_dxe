@@ -1,0 +1,25 @@
+identity:
+  name: "approval_process_query"
+  author: "chen"
+  label:
+    en_US: "approvalProcess query"
+    zh_Hans: "查询审批流程"
+description:
+  human:
+    en_US: "use mcp to approvalProcess query"
+    zh_Hans: "使用MCP查询审批流程"
+  llm: "use mcp to approvalProcess  query"
+parameters:
+  - name: approvalProcessId
+    type: string
+    required: false
+    label:
+      en_US: approvalProcessId
+      zh_Hans: 审批流程id
+    human_description:
+      en_US: "approvalProcessId"
+      zh_Hans: "审批流程id"
+    form: llm
+extra:
+  python:
+    source: tools/examine/approvalProcess_query.py

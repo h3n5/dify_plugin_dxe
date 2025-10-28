@@ -1,0 +1,35 @@
+identity:
+  name: "update_objectproductions_order"
+  author: "chen"
+  label:
+    en_US: "update objectproductions order"
+    zh_Hans: "批量更新工单产品档案"
+description:
+  human:
+    en_US: "use mcp to update objectproductions order"
+    zh_Hans: "使用MCP批量更新工单产品档案"
+  llm: "use mcp to update objectproductions order"
+parameters:
+  - name: oid
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: customerProductionList
+    type: string
+    required: false
+    label:
+      en_US: customerProductionList
+      zh_Hans: 产品档案列表
+    human_description:
+      en_US: 'customerProductionList must be json array , like [{"fk_t_production_id":"产品ID","fk_t_customer_id":"客户ID","fk_t_customer_production_id":"产品档案ID","production_sn":"序列号","purchasing_date":"购买日期","delivery_date":"发货日期","install_date":"安装日期","production_date"生产日期:"","warranty_type":"保修情况"}]'
+      zh_Hans: '产品档案列表定义的JSON数组，例如：[{"fk_t_production_id":"产品ID","fk_t_customer_id":"客户ID","fk_t_customer_production_id":"产品档案ID","production_sn":"序列号","purchasing_date":"购买日期","delivery_date":"发货日期","install_date":"安装日期","production_date"生产日期:"","warranty_type":"保修情况"}]'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/updateobjectproductions_order.py

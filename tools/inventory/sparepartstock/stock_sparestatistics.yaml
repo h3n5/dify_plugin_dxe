@@ -1,0 +1,25 @@
+identity:
+  name: "stock_sparestatistics"
+  author: "chen"
+  label:
+    en_US: "stock sparestatistics"
+    zh_Hans: "获取备件各状态统计"
+description:
+  human:
+    en_US: "use mcp to stock sparestatistics"
+    zh_Hans: "use mcp to stock sparestatistics"
+  llm: "use mcp to stock sparestatistics"
+parameters:
+  - name: warehouseId
+    type: string
+    required: false
+    label:
+      en_US: warehouseId
+      zh_Hans: 仓库id
+    human_description:
+      en_US: "warehouseId"
+      zh_Hans: "仓库id"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/sparepartstock/stock_sparestatistics.py

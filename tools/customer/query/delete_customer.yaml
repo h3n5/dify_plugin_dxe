@@ -1,0 +1,25 @@
+identity:
+  name: "delete_customer"
+  author: "chen"
+  label:
+    en_US: "delete customer"
+    zh_Hans: "删除客户"
+description:
+  human:
+    en_US: "use mcp to delete a customer"
+    zh_Hans: "使用mcp删除客户"
+  llm: "use mcp to delete a customer"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: customer id
+      zh_Hans: 客户id
+    human_description:
+      en_US: "the id of the customer to delete"
+      zh_Hans: "客户id"
+    form: llm
+extra:
+  python:
+    source: tools/customer/query/delete_customer.py

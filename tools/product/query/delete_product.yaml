@@ -1,0 +1,30 @@
+identity:
+  name: dxe_mcp_tool_product_query_delete
+  author: Dify
+  label:
+    zh_Hans: 删除产品
+    en_US: Delete Product
+
+description:
+  human:
+    zh_Hans: 删除指定的产品信息
+    en_US: Delete specified product information
+  llm: Tool for deleting product
+  
+parameters:
+  - name: id
+    label:
+      zh_Hans: 产品ID
+      en_US: Product ID
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 要删除的产品ID
+      en_US: ID of the product to delete
+    form: llm
+  
+
+  
+extra:
+  python:
+    source: tools/product/query/delete_product.py

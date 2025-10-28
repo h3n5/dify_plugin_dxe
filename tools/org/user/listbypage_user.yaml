@@ -1,0 +1,45 @@
+identity:
+  name: "listbypage_user"
+  author: "zhz"
+  label:
+    en_US: "listbypage user"
+    zh_Hans: "分页查询用户"
+description:
+  human:
+    en_US: "use mcp to listbypage user"
+    zh_Hans: "使用MCP分页查询用户"
+  llm: "use mcp to listbypage user"
+parameters:
+  - name: keyword
+    type: string
+    required: false
+    label:
+      en_US: keyword
+      zh_Hans: 关键字(姓名或电话)
+    human_description:
+      en_US: "keyword"
+      zh_Hans: "关键字(姓名或电话)"
+    form: llm
+  - name: pageIndex
+    type: string
+    required: true
+    label:
+      en_US: pageIndex
+      zh_Hans: 页码
+    human_description:
+      en_US: "pageIndex"
+      zh_Hans: "页码"
+    form: llm
+  - name: pageSize
+    type: string
+    required: true
+    label:
+      en_US: pageSize
+      zh_Hans: 每页数量
+    human_description:
+      en_US: "pageSize"
+      zh_Hans: "每页数量"
+    form: llm
+extra:
+  python:
+    source: tools/org/user/listbypage_user.py

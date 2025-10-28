@@ -1,0 +1,35 @@
+identity:
+  name: "old_sparepart_personal_total"
+  author: "chen"
+  label:
+    en_US: "old sparepart personal total"
+    zh_Hans: "查询旧件个人仓库总数"
+description:
+  human:
+    en_US: "use mcp to old sparepart personal total"
+    zh_Hans: "use mcp to old sparepart personal total"
+  llm: "use mcp to old sparepart personal total"
+parameters:
+  - name: keyword
+    type: string
+    required: false
+    label:
+      en_US: keyword
+      zh_Hans: 旧件名称及旧件编号模糊搜索
+    human_description:
+      en_US: "keyword"
+      zh_Hans: "旧件名称及旧件编号模糊搜索"
+    form: llm
+  - name: userId
+    type: string
+    required: false
+    label:
+      en_US: userId
+      zh_Hans: 人员id
+    human_description:
+      en_US: "userId"
+      zh_Hans: "人员id"
+    form: llm
+extra:
+  python:
+    source: tools/inventory/oldsparepart/stock/old_sparepart_personal_total.py

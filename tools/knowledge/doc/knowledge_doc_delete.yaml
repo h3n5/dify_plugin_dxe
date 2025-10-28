@@ -1,0 +1,25 @@
+identity:
+  name: "knowledege_doc_delete"
+  author: "chen"
+  label:
+    en_US: "knowledge doc  delete"
+    zh_Hans: "删除doc"
+description:
+  human:
+    en_US: "use mcp to knowledge doc  delete"
+    zh_Hans: "使用MCP删除doc"
+  llm: "use mcp to delete doc"
+parameters:
+  - name: id
+    type: string
+    required: false
+    label:
+      en_US: doc id
+      zh_Hans: doc Id
+    human_description:
+      en_US: "doc id"
+      zh_Hans: "doc Id"
+    form: llm
+extra:
+  python:
+    source: tools/knowledge/doc/knowledge_doc_delete.py

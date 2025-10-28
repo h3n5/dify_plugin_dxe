@@ -1,0 +1,25 @@
+identity:
+  name: "get_group"
+  author: "zhz"
+  label:
+    en_US: "get group"
+    zh_Hans: "查询团队详情"
+description:
+  human:
+    en_US: "use mcp to get group"
+    zh_Hans: "使用MCP查询团队详情"
+  llm: "use mcp to get group"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 团队ID
+    human_description:
+      en_US: "use id to query group"
+      zh_Hans: "使用团队ID查询团队"
+    form: llm
+extra:
+  python:
+    source: tools/org/group/get_group.py

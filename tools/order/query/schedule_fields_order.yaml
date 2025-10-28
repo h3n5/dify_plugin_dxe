@@ -1,0 +1,35 @@
+identity:
+  name: "schedule_fields_order"
+  author: "chen"
+  label:
+    en_US: "schedule_fields_order"
+    zh_Hans: "查询工单进度字段"
+description:
+  human:
+    en_US: "use mcp to get order schedule fields"
+    zh_Hans: "use mcp to get order schedule fields"
+  llm: "use mcp to get order schedule fields"
+parameters:
+  - name: orderId
+    type: string
+    required: true
+    label:
+      en_US: id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "use orderId to query order schedule fields"
+      zh_Hans: "使用工单ID查询工单进度字段"
+    form: llm
+  - name: scheduleId
+    type: string
+    required: false
+    label:
+      en_US: scheduleId
+      zh_Hans: 进度ID
+    human_description:
+      en_US: "use scheduleId to query order schedule fields"
+      zh_Hans: "使用进度ID查询工单进度字段"
+    form: llm
+extra:
+  python:
+    source: tools/order/query/schedule_fields_order.py

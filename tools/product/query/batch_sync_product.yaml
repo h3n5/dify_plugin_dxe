@@ -1,0 +1,28 @@
+identity:
+  name: dxe_mcp_tool_product_query_batchsync
+  author: Dify
+  label:
+    zh_Hans: 批量同步产品
+    en_US: Batch Sync Products
+
+description:
+  human:
+    zh_Hans: 批量同步产品信息
+    en_US: Batch sync product information
+  llm: Tool for batch synchronizing product data
+  
+parameters:
+  - name: productList
+    label:
+      zh_Hans: 产品列表
+      en_US: Product List
+    type: string
+    required: true
+    human_description:
+      zh_Hans: 要同步的产品列表，每个产品必须包含openObjectId、categoryOpenObjectId、name和code字段
+      en_US: List of products to sync, each product must contain openObjectId, categoryOpenObjectId, name and code fields
+    form: llm
+  
+extra:
+  python:
+    source: tools/product/query/batch_sync_product.py

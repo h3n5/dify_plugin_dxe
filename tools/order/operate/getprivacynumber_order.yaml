@@ -1,0 +1,35 @@
+identity:
+  name: "getprivacynumber_order"
+  author: "chen"
+  label:
+    en_US: "get privacy number"
+    zh_Hans: "获取工单隐私号码"
+description:
+  human:
+    en_US: "use mcp to get privacy number"
+    zh_Hans: "使用MC获取工单隐私号码"
+  llm: "use mcp to get privacy number"
+parameters:
+  - name: id
+    type: string
+    required: true
+    label:
+      en_US: order id
+      zh_Hans: 工单ID
+    human_description:
+      en_US: "orderId"
+      zh_Hans: "工单ID"
+    form: llm
+  - name: userMap
+    type: string
+    required: true
+    label:
+      en_US: userMap
+      zh_Hans: 拨打人员
+    human_description:
+      en_US: 'userMap must be json object , like {"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+      zh_Hans: '负责人定义的JSON对象，例如：{"dt_userId":"业务系统用户id1","phone":"手机号1"}'
+    form: llm
+extra:
+  python:
+    source: tools/order/operate/getprivacynumber_order.py
